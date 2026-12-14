@@ -6,7 +6,7 @@
 <title>Blog | SIEMRIDE</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=JetBrains+Mono:wght@400;500;600&family=Work+Sans:wght@400;500;600;700&family=Noto+Sans+Khmer:wght@400;500;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=JetBrains+Mono:wght@400;500;600&family=Work+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400;500;700&family=Pinyon+Script&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="../Image/logo2.png">
 <script>try{var l=localStorage.getItem("siemride_lang");if(l&&l!=="en"){document.documentElement.className+=" i18n-wait";setTimeout(function(){document.documentElement.classList.remove("i18n-wait")},1500)}}catch(e){}</script>
 <link rel="stylesheet" href="../CssStyle/style.css?v=20261110-1">
@@ -31,7 +31,7 @@
   *{box-sizing:border-box;}
   body{
     margin:0;
-    font-family:'Work Sans',sans-serif;
+    font-family:'Inter',sans-serif;
     color:var(--ink);
     background:var(--white);
     line-height:1.65;
@@ -95,7 +95,7 @@
   }
   .filter-tabs{display:flex;gap:10px;flex-wrap:wrap;}
   .tab{
-    font-family:'Work Sans',sans-serif;font-weight:700;font-size:0.85rem;
+    font-family:'Inter',sans-serif;font-weight:700;font-size:0.85rem;
     background:transparent;border:1.5px solid var(--ink);color:var(--ink);
     padding:9px 20px;border-radius:30px;cursor:pointer;transition:background .2s,color .2s;
   }
@@ -106,7 +106,7 @@
   }
   .journal-search input{
     border:none;background:transparent;outline:none;
-    font-family:'Work Sans',sans-serif;font-size:0.88rem;color:var(--ink);width:220px;
+    font-family:'Inter',sans-serif;font-size:0.88rem;color:var(--ink);width:220px;
   }
   .journal-search .search-icon{color:var(--ink-soft);font-size:0.95rem;}
 
@@ -235,7 +235,7 @@
   .back-to-top{
     display:flex;align-items:center;gap:8px;
     color:#A9BDB4;background:none;border:none;cursor:pointer;
-    font-family:'Work Sans',sans-serif;font-size:0.82rem;
+    font-family:'Inter',sans-serif;font-size:0.82rem;
     transition:color .2s;
   }
   .back-to-top:hover{color:var(--gold);}
@@ -255,6 +255,10 @@
 .tab:hover:not(.active){color:var(--ink)}
 .tab.active{background:none;color:#2E5590;border-bottom-color:#2E5590}
 .filter-row{padding:18px 0}
+</style>
+<style id="site-font">
+/* Body font: Inter (clean neo-grotesque). Khmer falls back to Noto Sans Khmer. */
+body,button,input,select,textarea{font-family:'Inter','Noto Sans Khmer',sans-serif;}
 </style>
 </head>
 <body>
