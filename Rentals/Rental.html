@@ -6,7 +6,7 @@
 <title>Rental in Siem Reap | SIEMRIDE</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;700&family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;700&family=Work+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script>try{var l=localStorage.getItem("siemride_lang");if(l&&l!=="en"){document.documentElement.className+=" i18n-wait";setTimeout(function(){document.documentElement.classList.remove("i18n-wait")},1500)}}catch(e){}</script>
 <link rel="stylesheet" href="../CssStyle/style.css?v=20261110-1">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -20,7 +20,7 @@
   --line:rgba(36,31,25,.14);
 }
 *{box-sizing:border-box;}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:'Work Sans',sans-serif;font-size:1rem;line-height:1.55;-webkit-font-smoothing:antialiased;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;font-size:1rem;line-height:1.55;-webkit-font-smoothing:antialiased;}
 .wrap{max-width:1180px;margin:0 auto;padding:0 28px;}
 a{color:inherit;}
 .stencil{font-family:'Anton',sans-serif;text-transform:uppercase;letter-spacing:.01em;color:var(--ink);line-height:.98;}
@@ -51,7 +51,7 @@ body{padding-top:72px;padding-top:var(--hdr-h,72px);}
 .rt-tabs-bar{position:sticky;top:var(--hdr-h,66px);z-index:50;background:var(--bg);border-bottom:1px solid var(--line);margin-top:8px;}
 .rt-tabs{display:flex;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:14px 0;scrollbar-width:none;}
 .rt-tabs::-webkit-scrollbar{display:none;}
-.rt-tab{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:30px;padding:11px 22px;font-family:'Work Sans',sans-serif;font-weight:700;font-size:.9rem;cursor:pointer;transition:.2s;}
+.rt-tab{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:30px;padding:11px 22px;font-family:'Inter',sans-serif;font-weight:700;font-size:.9rem;cursor:pointer;transition:.2s;}
 .rt-tab:hover{background:var(--panel-2);}
 .rt-tab.is-active{background:var(--hazard);color:var(--paper);border-color:var(--hazard);}
 .rt-tab .rt-emoji{font-size:1.05rem;line-height:1;}
@@ -61,7 +61,7 @@ body{padding-top:72px;padding-top:var(--hdr-h,72px);}
 @keyframes fadeIn{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:none;}}
 
 .rr-cta-row{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:40px 0 0;}
-.btn-rr{display:inline-flex;align-items:center;gap:10px;background:#2E5590;color:var(--paper);font-family:'Work Sans',sans-serif;font-weight:700;font-size:.95rem;letter-spacing:.01em;padding:15px 30px;border-radius:30px;text-decoration:none;transition:.2s;}
+.btn-rr{display:inline-flex;align-items:center;gap:10px;background:#2E5590;color:var(--paper);font-family:'Inter',sans-serif;font-weight:700;font-size:.95rem;letter-spacing:.01em;padding:15px 30px;border-radius:30px;text-decoration:none;transition:.2s;}
 .btn-rr:hover{opacity:.85;}
 .rr-stats{display:flex;gap:32px;flex-wrap:wrap;}
 .rr-stats div{font-family:'JetBrains Mono',monospace;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-dim);}
@@ -136,7 +136,7 @@ body{padding-top:72px;padding-top:var(--hdr-h,72px);}
 .rr-cta .kicker{font-family:'JetBrains Mono',monospace;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-dim);display:block;}
 
 /* footer */
-footer{background:#172242;color:#C7D6CF;padding:40px 0 0;margin-top:20px;font-family:'Work Sans',sans-serif;}
+footer{background:#172242;color:#C7D6CF;padding:40px 0 0;margin-top:20px;font-family:'Inter',sans-serif;}
 .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,.1);}
 @media(max-width:980px){.footer-grid{grid-template-columns:repeat(2,1fr);}}
 @media(max-width:760px){.footer-grid{grid-template-columns:1fr;}}
@@ -154,7 +154,7 @@ footer a:hover{color:#FFFDF8;}
 .footer-contact li{display:flex;gap:10px;align-items:flex-start;color:#C7D6CF;}
 .footer-contact svg{flex-shrink:0;margin-top:2px;color:#D9A441;}
 .footer-bottom{display:flex;justify-content:space-between;align-items:center;padding:22px 0;font-size:.82rem;color:#7E9089;flex-wrap:wrap;gap:10px;font-family:'JetBrains Mono',monospace;}
-.back-to-top{display:flex;align-items:center;gap:8px;color:#A9BDB4;background:none;border:none;cursor:pointer;font-family:'Work Sans',sans-serif;font-size:.82rem;transition:color .2s;}
+.back-to-top{display:flex;align-items:center;gap:8px;color:#A9BDB4;background:none;border:none;cursor:pointer;font-family:'Inter',sans-serif;font-size:.82rem;transition:color .2s;}
 .back-to-top:hover{color:#D9A441;}
 .back-to-top svg{flex-shrink:0;transition:transform .2s;}
 .back-to-top:hover svg{transform:translateY(-2px);}
@@ -173,7 +173,7 @@ footer a:hover{color:#FFFDF8;}
 .bk-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px;}
 .bk-field label{display:block;font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-dim);margin-bottom:7px;}
 .bk-optional{text-transform:none;letter-spacing:0;color:var(--ink-faint);}
-.bk-field input,.bk-field select,.bk-field textarea{width:100%;box-sizing:border-box;background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:11px 12px;font-family:'Work Sans',sans-serif;font-size:.92rem;color:var(--ink);appearance:none;-webkit-appearance:none;}
+.bk-field input,.bk-field select,.bk-field textarea{width:100%;box-sizing:border-box;background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:11px 12px;font-family:'Inter',sans-serif;font-size:.92rem;color:var(--ink);appearance:none;-webkit-appearance:none;}
 .bk-field select{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23241F19' stroke-width='3'><path d='M6 9l6 6 6-6'/></svg>");background-repeat:no-repeat;background-position:right 12px center;background-size:11px;padding-right:32px;}
 .bk-field input:focus,.bk-field select:focus,.bk-field textarea:focus{outline:none;border-color:#2E5590;box-shadow:0 0 0 3px rgba(46,85,144,.12);}
 .bk-field-full{margin-top:18px;}
@@ -181,10 +181,10 @@ footer a:hover{color:#FFFDF8;}
 .bk-error{display:none;color:var(--rust,#B23A24);font-size:.82rem;margin:14px 0 0;}
 .bk-error.is-visible{display:block;}
 .bk-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:26px;}
-.bk-btn-dark{display:inline-flex;align-items:center;gap:9px;background:var(--hazard);color:var(--paper);border:none;border-radius:30px;padding:14px 26px;font-family:'Work Sans',sans-serif;font-weight:700;font-size:.92rem;cursor:pointer;transition:.2s;}
+.bk-btn-dark{display:inline-flex;align-items:center;gap:9px;background:var(--hazard);color:var(--paper);border:none;border-radius:30px;padding:14px 26px;font-family:'Inter',sans-serif;font-weight:700;font-size:.92rem;cursor:pointer;transition:.2s;}
 .bk-btn-dark:hover{opacity:.88;}
-.bk-alt-link{background:none;border:none;padding:0;font-size:.86rem;color:var(--ink-dim);text-decoration:underline;cursor:pointer;font-family:'Work Sans',sans-serif;}
-.bk-clear-btn{background:none;border:none;padding:0;font-size:.82rem;color:var(--ink-faint);text-decoration:underline;cursor:pointer;margin-left:auto;font-family:'Work Sans',sans-serif;}
+.bk-alt-link{background:none;border:none;padding:0;font-size:.86rem;color:var(--ink-dim);text-decoration:underline;cursor:pointer;font-family:'Inter',sans-serif;}
+.bk-clear-btn{background:none;border:none;padding:0;font-size:.82rem;color:var(--ink-faint);text-decoration:underline;cursor:pointer;margin-left:auto;font-family:'Inter',sans-serif;}
 .bk-summary h4,.bk-success h4{font-size:1.4rem;margin:0 0 8px;}
 .bk-summary-list{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px;margin:20px 0 6px;padding:18px;background:var(--panel);border-radius:3px;}
 .bk-summary-list div{display:flex;flex-direction:column;gap:2px;}
@@ -332,8 +332,12 @@ footer a:hover{color:#FFFDF8;}
 </style>
 <style id="rt-name-font">
 /* easier-to-read vehicle names */
-.spec-table td.rt-type{font-family:'Work Sans',system-ui,sans-serif;font-weight:700;text-transform:none;letter-spacing:0;font-size:1.02rem;color:var(--ink,#241f19)}
+.spec-table td.rt-type{font-family:'Inter',system-ui,sans-serif;font-weight:700;text-transform:none;letter-spacing:0;font-size:1.02rem;color:var(--ink,#241f19)}
 @media (max-width:640px){.spec-table td.rt-type{font-size:.9rem;line-height:1.25}}
+</style>
+<style id="site-font">
+/* Body font: Inter (clean neo-grotesque). Khmer falls back to Noto Sans Khmer. */
+body,button,input,select,textarea{font-family:'Inter','Noto Sans Khmer',sans-serif;}
 </style>
 </head>
 
@@ -507,11 +511,11 @@ footer a:hover{color:#FFFDF8;}
 <div class="rt-tabs-bar">
   <div class="wrap">
     <div class="rt-tabs" role="tablist" aria-label="Rental type">
-      <button type="button" class="rt-tab is-active" role="tab" data-tab="bike"><span class="rt-emoji">🚲</span><span data-i18n="dd_bicycle">Bicycle</span></button>
-      <button type="button" class="rt-tab" role="tab" data-tab="ebike"><span class="rt-emoji">⚡</span><span data-i18n="dd_ebike">E-Bike</span></button>
-      <button type="button" class="rt-tab" role="tab" data-tab="moto"><span class="rt-emoji">🛵</span><span data-i18n="dd_moto">Moto</span></button>
-      <button type="button" class="rt-tab" role="tab" data-tab="tuktuk"><span class="rt-emoji">🛺</span><span data-i18n="dd_tukTuk">Tuk Tuk</span></button>
-      <button type="button" class="rt-tab" role="tab" data-tab="carvan"><span class="rt-emoji">🚐</span><span data-i18n="dd_carVan">Car / Van</span></button>
+      <button type="button" class="rt-tab is-active" role="tab" data-tab="bike"><span class="rt-emoji"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="5.5" cy="16.5" r="4" stroke="#1F8A5B" stroke-width="1.7"/><circle cx="18.5" cy="16.5" r="4" stroke="#1F8A5B" stroke-width="1.7"/><circle cx="5.5" cy="16.5" r="0.9" fill="#1F8A5B"/><circle cx="18.5" cy="16.5" r="0.9" fill="#1F8A5B"/><path d="M5.5 16.5L9 9M5.5 16.5H11M9 9l2 7.5M9 9h6.5M11 16.5l4.5-7 3 7" stroke="#1F8A5B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 7.8h3.6M15.5 9.5L14.8 6.8H17.2" stroke="#DD7A2E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span data-i18n="dd_bicycle">Bicycle</span></button>
+      <button type="button" class="rt-tab" role="tab" data-tab="ebike"><span class="rt-emoji"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="5.5" cy="16.5" r="4" stroke="#1D4ED8" stroke-width="2.4"/><circle cx="18.5" cy="16.5" r="4" stroke="#1D4ED8" stroke-width="2.4"/><circle cx="18.5" cy="16.5" r="1.7" fill="#FFC21A"/><path d="M5.5 16.5L9 9.6M5.5 16.5H11M9 9.6l2 6.9M9 9.6h6.3M11 16.5l4.3-6.9 3.2 6.9" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="8.9" y="11.2" width="3.4" height="4.4" rx="1" fill="#FFC21A" stroke="#1D4ED8" stroke-width="1" transform="rotate(14 10.6 13.4)"/><path d="M6.6 8.2h3.4M15.3 9.6l-.6-2.6h2.5" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M20.6 0.8l-3 4.6h2.3l-1.4 4 4-5.2h-2.3l1.2-3.4z" fill="#F59E0B"/></svg></span><span data-i18n="dd_ebike">E-Bike</span></button>
+      <button type="button" class="rt-tab" role="tab" data-tab="moto"><span class="rt-emoji"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="5.5" cy="17" r="3.3" fill="#2B2B2B"/><circle cx="5.5" cy="17" r="1.2" fill="#fff"/><circle cx="18.5" cy="17" r="3.3" fill="#2B2B2B"/><circle cx="18.5" cy="17" r="1.2" fill="#fff"/><path d="M18.5 17L16.3 8.6M14.6 7.6l3.6-1M5.5 17l4-3.5" stroke="#2B2B2B" stroke-width="1.8" stroke-linecap="round"/><path d="M7 13C7 10.2 9.4 9 12 9h2.8l1.8 3-2.8 2.6H9.5z" fill="#E8590C"/><path d="M4.4 10.4h5.2" stroke="#9E2F00" stroke-width="2.2" stroke-linecap="round"/><circle cx="17.4" cy="9.4" r="1.2" fill="#FFC21A"/></svg></span><span data-i18n="dd_moto">Moto</span></button>
+      <button type="button" class="rt-tab" role="tab" data-tab="tuktuk"><span class="rt-emoji"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="4.6" cy="17.4" r="3" fill="#2B2B2B"/><circle cx="4.6" cy="17.4" r="1" fill="#fff"/><circle cx="17.6" cy="17.4" r="3.2" fill="#2B2B2B"/><circle cx="17.6" cy="17.4" r="1.1" fill="#fff"/><path d="M4.6 17.4L6.6 9.6M5.2 8.6l3-.9" stroke="#2B2B2B" stroke-width="1.7" stroke-linecap="round"/><path d="M5.8 15c0-2.4 1.4-3.6 3-3.6h1.2v3.6z" fill="#E8590C"/><path d="M10 15.2h2.2" stroke="#2B2B2B" stroke-width="1.6" stroke-linecap="round"/><path d="M11.6 6.6h9.8c.6 0 1 .4 1 1v1.6h-12V8.2c0-.9.5-1.6 1.2-1.6z" fill="#F5A623"/><path d="M12.4 9.2V14M21 9.2V14" stroke="#9A5B00" stroke-width="1.4" stroke-linecap="round"/><rect x="11.2" y="13.6" width="11" height="2.4" rx=".8" fill="#C2410C"/><circle cx="14.2" cy="11.4" r="1.2" fill="#FFD9A0"/></svg></span><span data-i18n="dd_tukTuk">Tuk Tuk</span></button>
+      <button type="button" class="rt-tab" role="tab" data-tab="carvan"><span class="rt-emoji"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M1.8 16.6V11.4l2.7-3.4h10.6l4.4 3.2 2.7.9v4.5z" fill="#0E9AA7"/><path d="M5 11l1.3-2h3V11zM10.8 9h4l2.9 2h-6.9z" fill="#CFF1F7"/><path d="M1.8 14.2h20.4" stroke="#0A6F79" stroke-width="1"/><circle cx="21.2" cy="13.4" r="1" fill="#FFC21A"/><circle cx="6.8" cy="17.2" r="2.7" fill="#2B2B2B"/><circle cx="6.8" cy="17.2" r="1" fill="#fff"/><circle cx="17" cy="17.2" r="2.7" fill="#2B2B2B"/><circle cx="17" cy="17.2" r="1" fill="#fff"/></svg></span><span data-i18n="dd_carVan">Car / Van</span></button>
     </div>
   </div>
 </div>
