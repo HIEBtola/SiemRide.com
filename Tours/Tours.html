@@ -7,7 +7,7 @@
 <title>MOTO TOURS | SIEMRIDE</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=JetBrains+Mono:wght@400;500&family=Work+Sans:wght@400;500;600;700&family=Noto+Sans+Khmer:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=JetBrains+Mono:wght@400;500&family=Work+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400;500;700&display=swap" rel="stylesheet">
 <script>try{var l=localStorage.getItem("siemride_lang");if(l&&l!=="en"){document.documentElement.className+=" i18n-wait";setTimeout(function(){document.documentElement.classList.remove("i18n-wait")},1500)}}catch(e){}</script>
 <link rel="stylesheet" href="../CssStyle/style.css?v=20261110-1">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -129,7 +129,7 @@
     position:absolute;top:10px;right:10px;z-index:2;
     display:inline-flex;align-items:center;gap:5px;
     background:var(--white);color:var(--ink);border:none;cursor:pointer;
-    font-family:'Work Sans',sans-serif;font-size:0.7rem;font-weight:600;
+    font-family:'Inter',sans-serif;font-size:0.7rem;font-weight:600;
     padding:5px 10px;border-radius:20px;
     box-shadow:0 3px 10px rgba(0,0,0,0.12);
     transition:color .15s;
@@ -151,7 +151,7 @@
      (replaces the old Moto/Bike/E-Bike pill row, moved to sit under the page H2) */
   .tour-select-wrap{margin-bottom:32px;}
   .tour-select-heading{
-    font-family:'Work Sans',sans-serif;font-weight:800;font-size:0.92rem;
+    font-family:'Inter',sans-serif;font-weight:800;font-size:0.92rem;
     text-transform:uppercase;letter-spacing:0.02em;
     color:var(--bt-accent);margin:0 0 10px;
   }
@@ -160,7 +160,7 @@
     width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;
     padding:13px 18px;border-radius:10px;
     border:1.5px solid var(--teal-deep);background:var(--white);
-    font-family:'Work Sans',sans-serif;font-size:0.94rem;color:var(--ink);
+    font-family:'Inter',sans-serif;font-size:0.94rem;color:var(--ink);
     cursor:pointer;text-align:left;transition:border-color .2s,box-shadow .2s;
   }
   .tour-select-trigger:hover,.tour-select-trigger[aria-expanded="true"]{
@@ -182,7 +182,7 @@
   .tour-select-list[hidden]{display:none;}
   .tour-select-option{
     padding:10px 12px;border-radius:7px;cursor:pointer;
-    font-family:'Work Sans',sans-serif;font-size:0.9rem;color:var(--ink-soft);
+    font-family:'Inter',sans-serif;font-size:0.9rem;color:var(--ink-soft);
     transition:background .15s,color .15s;
   }
   .tour-select-option strong{color:var(--ink);font-weight:700;margin-right:4px;}
@@ -329,7 +329,7 @@ body:has(#burgerWrap.open) .wa-float{
 .tours-tabs{position:sticky;top:var(--hdr-h,66px);z-index:90;display:flex;justify-content:center;gap:10px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;
   padding:14px 16px 16px;background:rgba(255,253,248,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--sand-deep,#E7DCC3)}
 .tours-tabs::-webkit-scrollbar{display:none}
-.tours-tab{flex:0 0 auto;display:inline-flex;align-items:center;gap:10px;font-family:'Work Sans',sans-serif;font-weight:700;font-size:.92rem;cursor:pointer;
+.tours-tab{flex:0 0 auto;display:inline-flex;align-items:center;gap:10px;font-family:'Inter',sans-serif;font-weight:700;font-size:.92rem;cursor:pointer;
   background:#fff;color:var(--ink,#221F1A);border:1.5px solid rgba(36,31,25,.12);border-radius:99px;padding:8px 22px 8px 9px;box-shadow:0 2px 6px rgba(36,31,25,.06);
   transition:transform .22s cubic-bezier(.2,.8,.2,1),box-shadow .22s,background .22s,color .22s,border-color .22s}
 .tours-tab-ico{width:34px;height:34px;border-radius:50%;background:var(--sand,#F3ECDD);display:grid;place-items:center;font-size:1.1rem;line-height:1;transition:transform .3s cubic-bezier(.3,1.6,.5,1),background .22s}
@@ -355,6 +355,17 @@ body:has(#burgerWrap.open) .wa-float{
 }
 .btn-dark{padding:10px 18px;font-size:.9rem}
 .btn-dark svg{width:12px;height:12px;padding:6px}
+</style>
+<style id="site-font">
+/* Body font: Inter (clean neo-grotesque). Khmer falls back to Noto Sans Khmer. */
+body,button,input,select,textarea{font-family:'Inter','Noto Sans Khmer',sans-serif;}
+</style>
+<style id="tour-panel-type">
+/* Tour detail panel typography: clear, readable sans */
+.tour-lightbox .tl-body .tl-section h4{font-family:'Inter','Noto Sans Khmer',sans-serif;font-size:1.75rem;font-weight:600;text-transform:none;letter-spacing:0;line-height:1.2;color:var(--ink,#1c1a16);margin:0 0 14px;}
+.tour-lightbox .tl-body .tl-desc,.tour-lightbox .tl-body .tl-desc p,.tour-lightbox .tl-body .tl-bullets li,.tour-lightbox .tl-body .tl-itinerary li,.tour-lightbox .tl-body .tl-check-list li,.tour-lightbox .tl-body .tl-x-list li{font-family:'Inter','Noto Sans Khmer',sans-serif;font-size:1rem;line-height:1.5;font-weight:400;color:#1c1a16;}
+.tour-lightbox .tl-body .tl-desc p{margin:0 0 14px;}
+.tour-lightbox .tl-body .tl-bullets li,.tour-lightbox .tl-body .tl-check-list li,.tour-lightbox .tl-body .tl-x-list li{margin-bottom:10px;}
 </style>
 </head>
 
@@ -500,9 +511,9 @@ body:has(#burgerWrap.open) .wa-float{
 </section>
 
 <nav class="tours-tabs" id="toursTabs" role="tablist" aria-label="Tours">
-  <button type="button" class="tours-tab is-active" role="tab" aria-selected="true" data-tab="moto"><span class="tours-tab-ico">🏍️</span> <span data-i18n="dd_groupTours">Moto Tours</span></button>
-  <button type="button" class="tours-tab" role="tab" aria-selected="false" data-tab="bike"><span class="tours-tab-ico">🚲</span> <span data-i18n="dd_privateTours">Bike Tours</span></button>
-  <button type="button" class="tours-tab" role="tab" aria-selected="false" data-tab="ebike"><span class="tours-tab-ico">⚡</span> <span data-i18n="dd_tailorMade">E-Bike Tours</span></button>
+  <button type="button" class="tours-tab is-active" role="tab" aria-selected="true" data-tab="moto"><span class="tours-tab-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="5.5" cy="17" r="3.3" fill="#2B2B2B"/><circle cx="5.5" cy="17" r="1.2" fill="#fff"/><circle cx="18.5" cy="17" r="3.3" fill="#2B2B2B"/><circle cx="18.5" cy="17" r="1.2" fill="#fff"/><path d="M18.5 17L16.3 8.6M14.6 7.6l3.6-1M5.5 17l4-3.5" stroke="#2B2B2B" stroke-width="1.8" stroke-linecap="round"/><path d="M7 13C7 10.2 9.4 9 12 9h2.8l1.8 3-2.8 2.6H9.5z" fill="#E8590C"/><path d="M4.4 10.4h5.2" stroke="#9E2F00" stroke-width="2.2" stroke-linecap="round"/><circle cx="17.4" cy="9.4" r="1.2" fill="#FFC21A"/></svg></span> <span data-i18n="dd_groupTours">Moto Tours</span></button>
+  <button type="button" class="tours-tab" role="tab" aria-selected="false" data-tab="bike"><span class="tours-tab-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="5.5" cy="16.5" r="4" stroke="#1F8A5B" stroke-width="1.7"/><circle cx="18.5" cy="16.5" r="4" stroke="#1F8A5B" stroke-width="1.7"/><circle cx="5.5" cy="16.5" r="0.9" fill="#1F8A5B"/><circle cx="18.5" cy="16.5" r="0.9" fill="#1F8A5B"/><path d="M5.5 16.5L9 9M5.5 16.5H11M9 9l2 7.5M9 9h6.5M11 16.5l4.5-7 3 7" stroke="#1F8A5B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 7.8h3.6M15.5 9.5L14.8 6.8H17.2" stroke="#DD7A2E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span> <span data-i18n="dd_privateTours">Bike Tours</span></button>
+  <button type="button" class="tours-tab" role="tab" aria-selected="false" data-tab="ebike"><span class="tours-tab-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="5.5" cy="16.5" r="4" stroke="#1D4ED8" stroke-width="2.4"/><circle cx="18.5" cy="16.5" r="4" stroke="#1D4ED8" stroke-width="2.4"/><circle cx="18.5" cy="16.5" r="1.7" fill="#FFC21A"/><path d="M5.5 16.5L9 9.6M5.5 16.5H11M9 9.6l2 6.9M9 9.6h6.3M11 16.5l4.3-6.9 3.2 6.9" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="8.9" y="11.2" width="3.4" height="4.4" rx="1" fill="#FFC21A" stroke="#1D4ED8" stroke-width="1" transform="rotate(14 10.6 13.4)"/><path d="M6.6 8.2h3.4M15.3 9.6l-.6-2.6h2.5" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M20.6 0.8l-3 4.6h2.3l-1.4 4 4-5.2h-2.3l1.2-3.4z" fill="#F59E0B"/></svg></span> <span data-i18n="dd_tailorMade">E-Bike Tours</span></button>
 </nav>
 
 <div class="tours-panel" id="panel-moto" data-tab="moto" data-vehicle="Motorbike" data-package="Moto Tours">
@@ -516,15 +527,15 @@ body:has(#burgerWrap.open) .wa-float{
       <div class="tour-select-heading" data-i18n="tr_options">Tour Options & Highlights</div>
       <div class="tour-select-custom" id="tourSelectCustom">
         <button type="button" class="tour-select-trigger" id="tourSelectTrigger" aria-haspopup="listbox" aria-expanded="false">
-          <span class="tour-select-current"><strong>1.</strong> <span class="tour-select-current-title">Kick-Start Motorbike Adventure to Kulen Mountain</span></span>
+          <span class="tour-select-current"><span class="tour-select-current-title">Siem Reap Motorbike Tour to Phnom Kulen Mountain &amp; Waterfall – Local Village Experience</span></span>
           <svg class="tour-select-chevron" width="14" height="9" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 1l6 6 6-6"/></svg>
         </button>
         <ul class="tour-select-list" id="tourSelectList" role="listbox" hidden>
-          <li role="option" data-value="1" class="tour-select-option active"><strong>1.</strong> Siem Reap Motorbike Tour to Phnom Kulen Mountain &amp; Waterfall, Local Village Experience</li>
-          <li role="option" data-value="2" class="tour-select-option"><strong>2.</strong> 2-Day Phnom Kulen &amp; Koh Ker Motorbike Tour, Cambodia Jungle Temple Adventure</li>
-          <li role="option" data-value="3" class="tour-select-option"><strong>3.</strong> Koh Ker Temple Motorbike Day Tour – Ancient Khmer Capital from Siem Reap</li>
-          <li role="option" data-value="4" class="tour-select-option"><strong>4.</strong> Kampong Phluk Floating Village &amp; Tonle Sap Sunset Motorbike Tour, Siem Reap</li>
-          <li role="option" data-value="5" class="tour-select-option"><strong>5.</strong> 3-Day Siem Reap to Battambang Motorbike Tour – Bat Cave, Bamboo Train &amp; Rural Cambodia</li>
+          <li role="option" data-value="1" class="tour-select-option active">Siem Reap Motorbike Tour to Phnom Kulen Mountain &amp; Waterfall – Local Village Experience</li>
+          <li role="option" data-value="2" class="tour-select-option">2-Day Phnom Kulen &amp; Koh Ker Motorbike Tour – Cambodia Jungle Temple Adventure</li>
+          <li role="option" data-value="3" class="tour-select-option">Koh Ker Temple Motorbike Day Tour – Ancient Khmer Capital from Siem Reap</li>
+          <li role="option" data-value="4" class="tour-select-option">Kampong Phluk Floating Village &amp; Tonle Sap Sunset Motorbike Tour, Siem Reap</li>
+          <li role="option" data-value="5" class="tour-select-option">3-Day Siem Reap to Battambang Motorbike Tour – Bat Cave, Bamboo Train &amp; Rural Cambodia</li>
         </ul>
       </div>
     </div>
@@ -533,7 +544,7 @@ body:has(#burgerWrap.open) .wa-float{
     <div class="bt-layout" style="grid-template-columns:225px 1fr;gap:16px;">
       <div class="bt-sidebar-col">
         <div class="bt-itinerary" id="btItinerary">
-          <h4 class="bt-sidebar-title"><span data-i18n="bt_itinerary">Itinerary</span> <span class="bt-itin-subtitle">— 1. Kick-Start Motorbike Adventure to Kulen Mountain</span></h4>
+          <h4 class="bt-sidebar-title"><span data-i18n="bt_itinerary">Itinerary</span> <span class="bt-itin-subtitle">— Siem Reap Motorbike Tour to Phnom Kulen Mountain &amp; Waterfall – Local Village Experience</span></h4>
           <ol class="bt-itin-list" id="btItinList">
             <li class="bt-itin-item bt-itin-endpoint">
               <span class="bt-itin-dot bt-itin-dot-endpoint">
@@ -650,30 +661,32 @@ body:has(#burgerWrap.open) .wa-float{
         <div class="bt-cards bt-cards-inspiration" id="btCards">
          
           <article class="bt-card"
-            data-full="Swing a leg over your kick-start motorbike and leave the city behind. Your journey winds through quiet villages where water buffaloes graze beside emerald rice paddies, past the Buddhist temple of Wat Run near Phnom Bok, and on through the rustic charm of Tbaeng village. As the road climbs toward Phnom Kulen — Cambodia's sacred mountain — jungle tracks replace pavement and panoramic views open up around every bend.||At the top, plunge into the cool waters of Kulen Waterfall, a refreshing reward after the ride, complete with a changing room for a proper swim. After a relaxed lunch near the falls, continue on to marvel at a Reclining Buddha carved in the 16th century, then follow the River of a Thousand Lingas, where centuries-old carvings rest beneath flowing water. The day winds down with a scenic ride back through local villages to Siem Reap, leaving you with dust on your boots and a head full of memories."
-            data-highlights="Motorbike ride through authentic local villages|Farm animals, rice paddies &amp; palm groves along rural roads|Off-road jungle trails with sweeping mountain views|Swim at the sacred Kulen Waterfall|Reclining Buddha &amp; the River of a Thousand Lingas"
-            data-included="Manual motorbike rental|Bottled water|Lunch|Hotel pick-up &amp; drop-off"
-            data-excluded="Phnom Kulen mountain entrance/pass fee"
+            data-full="Discover the natural beauty and cultural heritage of Cambodia on a Phnom Kulen National Park day trip from Siem Reap. Travel through peaceful countryside, rice fields, and traditional villages before climbing the scenic mountain roads of Phnom Kulen.||Visit Wat Run and Tbaeng village along the way, then enjoy a refreshing swim at the famous Kulen Waterfall and a relaxing lunch surrounded by nature.||Continue exploring the sacred Reclining Buddha, carved into the mountain rock, and the fascinating River of a Thousand Lingas, featuring ancient Hindu carvings beneath flowing water.||Enjoy a memorable combination of nature, local culture, and Khmer history before returning to your hotel in Siem Reap."
+            data-highlights="Full-day manual motorbike ride, Siem Reap → Phnom Kulen Mountain|Motorbike ride through authentic local villages|Farm animals, rice paddies &amp; palm groves along rural roads|Off-road jungle trails with sweeping mountain views|Swim at the sacred Kulen Waterfall|Reclining Buddha &amp; the River of a Thousand Lingas"
+            data-included="Hotel pickup and drop-off in Siem Reap|English-speaking guide|Moto transportation|Experienced local driver|Lunch near Kulen Waterfall|Cold drinking water|Travel assistance throughout the trip"
+            data-excluded="Phnom Kulen National Park entrance ticket|Personal expenses|Snacks and additional drinks|Tips and gratuities|Travel insurance"
             data-location="Phnom Kulen National Park"
             data-duration="9 hours (approx)"
             data-tourstart="7:00 AM"
             data-distance="90-100km (approx)"
-            data-pricenote="The price is per rider, for a small group tour."
+            data-prices="1::99|2::79|3::69|4::59"
+            data-pricenote="Price per person depends on group size - see the rates above."
             data-seotitle="Siem Reap Motorbike Tour to Phnom Kulen Mountain &amp; Waterfall – Local Village Experience"
-            data-shortdesc="A full-day motorbike ride to Phnom Kulen for jungle trails, a sacred waterfall swim, and ancient Khmer relics."
+            data-shortdesc="Ride a manual motorbike from Siem Reap through rice paddies and jungle trails to Phnom Kulen National Park, cooling off at a sacred waterfall and discovering ancient Khmer relics along the way."
             data-notice="Wear closed shoes and clothing you don't mind getting dusty or wet — you'll be riding off-road and swimming at the waterfall. Cover shoulders and knees to visit the Reclining Buddha."
-            data-itinerary="7:00 AM::Our guide and driver pick you up from your hotel lobby. Gear check and a quick route briefing before setting off.||7:30 AM::Ride out through Siem Reap's back roads into the countryside, passing rice paddies and water buffalo grazing beside the road.||9:00 AM::Stop at Wat Run, a Buddhist temple near Phnom Bok, then continue on through the rustic charm of Tbaeng village.||10:30 AM::Pavement gives way to jungle track as the road climbs toward Phnom Kulen, Cambodia's sacred mountain, with panoramic views opening up around every bend.||11:15 AM::Arrive at Kulen Waterfall — plunge into the cool water, a refreshing reward after the ride (changing room on site).||12:30 PM::Relaxed lunch near the falls.||1:30 PM::Visit the Reclining Buddha, carved into the rock in the 16th century.||2:15 PM::Walk the River of a Thousand Lingas, where centuries-old carvings rest beneath flowing water.||3:00 PM::Begin the scenic ride back to Siem Reap through local villages.||4:00 PM::Arrive back at your hotel by tuk-tuk or moto.">
+            data-itinerary="7:00 AM::Our guide and driver pick you up from your hotel lobby. Gear check and a quick route briefing before setting off.||7:30 AM::Ride out through Siem Reap's back roads into the countryside, passing rice paddies and water buffalo grazing beside the road.||9:00 AM::Stop at Wat Run, a Buddhist temple near Phnom Bok, then continue on through the rustic charm of Tbaeng village.||10:30 AM::Pavement gives way to jungle track as the road climbs toward Phnom Kulen, Cambodia's sacred mountain, with panoramic views opening up around every bend.||11:15 AM::Arrive at Kulen Waterfall — plunge into the cool water, a refreshing reward after the ride (changing room on site).||12:30 PM::Relaxed lunch near the falls.||1:30 PM::Visit the Reclining Buddha, carved into the rock in the 16th century.||2:15 PM::Walk the River of a Thousand Lingas, where centuries-old carvings rest beneath flowing water.||3:00 PM::Begin the scenic ride back to Siem Reap through local villages.||4:00 PM::Arrive back at your hotel.">
             <div class="bt-card-thumb" data-images="../Image/Tour/Moto%20Tours/Kulen%20Mountain/Kulen%20Mountain%20%281%29.webp|../Image/Tour/Moto%20Tours/Kulen%20Mountain/Kulen%20Mountain%20%282%29.webp|../Image/Tour/Moto%20Tours/Kulen%20Mountain/Kulen%20Mountain%20%283%29.webp|../Image/Tour/Moto%20Tours/Kulen%20Mountain/Kulen%20Mountain%20%284%29.webp|../Image/Tour/Moto%20Tours/Kulen%20Mountain/Kulen%20Mountain%20%285%29.webp|../Image/Tour/Moto%20Tours/Kulen%20Mountain/Kulen%20Mountain%20%286%29.webp|../Image/Tour/Moto%20Tours/Kulen%20Mountain/Kulen%20Mountain%20%287%29.webp">
               <div class="bt-card-thumb-viewport">
                 <img src="../Image/Tour/Moto%20Tours/Kulen%20Mountain/Kulen%20Mountain%20%281%29.webp" alt="Siem Reap motorbike tour to Phnom Kulen Mountain and waterfall" loading="lazy" decoding="async">
                 <span class="bt-badge-location">📍 <span>Phnom Kulen National Park</span></span>
                 <span class="bt-card-caption"><span class="bt-cat-icon">🏍️</span> <span>
-                  1. Kick-Start Motorbike Adventure to Kulen Mountain</span></span>
+                  Kick-Start Motorbike Adventure to Kulen Mountain</span></span>
               </div>
             </div>
             <div class="bt-card-body">
-              <h3 onclick="openTourDetail(this); return false;">1. Siem Reap Motorbike Tour to Phnom Kulen Mountain &amp; Waterfall, Local Village Experience</h3>
+              <h3 onclick="openTourDetail(this); return false;">Siem Reap Motorbike Tour to Phnom Kulen Mountain &amp; Waterfall – Local Village Experience</h3>
               <ul class="bt-card-list">
+                <li>Full-day manual motorbike ride, Siem Reap → Phnom Kulen Mountain</li>
                 <li>Motorbike ride through authentic local villages</li>
                 <li>Farm animals, rice paddies &amp; palm groves along rural roads</li>
                 <li>Off-road jungle trails with sweeping mountain views</li>
@@ -682,9 +695,9 @@ body:has(#burgerWrap.open) .wa-float{
               </ul>
             </div>
             <div class="bt-card-price">
-              <div class="bt-price"><span class="bt-currency">$</span>119</div>
+              <div class="bt-price"><span class="bt-currency">$</span>59</div>
               <div class="bt-price-note">*starting price</div>
-              <div class="bt-price-note">*per rider, group tour</div>
+              <div class="bt-price-note">*per person, group tour</div>
               <a href="#" class="bt-details" onclick="openTourDetail(this); return false;">
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                 <span>Details</span>
@@ -695,21 +708,22 @@ body:has(#burgerWrap.open) .wa-float{
           <article class="bt-card"
             data-full="Some adventures need more than a day — this is one of them. Setting off from Siem Reap, your motorbike carries you through rice fields and jungle trails to Phnom Kulen, Cambodia's most revered mountain. Here you'll stand before the Reclining Buddha, trace the River of a Thousand Lingas, and cool off beneath the cascading Kulen waterfalls before settling in for a comfortable night's rest.||Day two takes you deeper into the wild, toward Koh Ker — the forgotten 10th-century capital of the Khmer Empire, swallowed by jungle for centuries. Arrive at the towering pyramid temple of Prasat Thom and wander among crumbling ruins far from the tourist crowds, guided by a rider who knows every trail and every story behind the stones."
             data-highlights="Motorbike ride through countryside and dense jungle|Swimming at Phnom Kulen's sacred waterfalls|Reclining Buddha &amp; the River of a Thousand Lingas|Prasat Thom pyramid temple at Koh Ker|Overnight resort stay with an experienced local guide"
-            data-included="Motorcycle, fuel &amp; experienced guide|Helmet|1-night accommodation|Entrance fees (Phnom Kulen &amp; Koh Ker)|Breakfast &amp; lunch"
-            data-excluded="Dinner|Drinks|Personal travel insurance"
+            data-included="Hotel pickup and drop-off in Siem Reap|Motorbike and fuel for the journey|Experienced local motorbike guide|One night's accommodation|Drinking water throughout the trip|Lunch on both days|Safety helmet|Guided visits to Phnom Kulen and Koh Ker|Local village and countryside exploration"
+            data-excluded="Phnom Kulen National Park entrance fee|Koh Ker temple entrance ticket|Personal expenses|Breakfast and dinner|Snacks and additional drinks|Tips and gratuities|Travel insurance|Any services not mentioned in the inclusions"
             data-location="Phnom Kulen &amp; Koh Ker"
-            data-pricenote="The price is per rider, for a small group tour."
+            data-prices="1::249|2::199|3::189|4::179"
+            data-pricenote="Price per person depends on group size - see the rates above."
             data-seotitle="2-Day Phnom Kulen &amp; Koh Ker Motorbike Tour – Cambodia Jungle Temple Adventure"
-            data-shortdesc="A two-day motorbike journey from Kulen's sacred waterfalls to the jungle pyramid of Koh Ker, with an overnight stay along the way.">
+            data-shortdesc="A two-day motorcycle expedition from Siem Reap's sacred Kulen waterfalls to the remote jungle pyramid of Koh Ker, with an overnight stay in comfort along the way.">
             <div class="bt-card-thumb" data-images="../Image/Tour/Moto%20Tours/Kulen%20Kohker/Kulen%20Kohker%20%281%29.webp|../Image/Tour/Moto%20Tours/Kulen%20Kohker/Kulen%20Kohker%20%282%29.webp|../Image/Tour/Moto%20Tours/Kulen%20Kohker/Kulen%20Kohker%20%283%29.webp|../Image/Tour/Moto%20Tours/Kulen%20Kohker/Kulen%20Kohker%20%284%29.webp|../Image/Tour/Moto%20Tours/Kulen%20Kohker/Kulen%20Kohker%20%285%29.webp|../Image/Tour/Moto%20Tours/Kulen%20Kohker/Kulen%20Kohker%20%286%29.webp|../Image/Tour/Moto%20Tours/Kulen%20Kohker/Kulen%20Kohker%20%287%29.webp">
               <div class="bt-card-thumb-viewport">
                 <img src="../Image/Tour/Moto%20Tours/Kulen%20Kohker/Kulen%20Kohker%20%281%29.webp" alt="Phnom Kulen and Koh Ker two-day motorbike expedition" loading="lazy" decoding="async">
                 <span class="bt-badge-location">📍 <span>Phnom Kulen &amp; Koh Ker</span></span>
-                <span class="bt-card-caption"><span class="bt-cat-icon">🏍️</span> <span>2. Phnom Kulen – Koh Ker Two-Day Expedition</span></span>
+                <span class="bt-card-caption"><span class="bt-cat-icon">🏍️</span> <span>Phnom Kulen – Koh Ker Two-Day Expedition</span></span>
               </div>
             </div>
             <div class="bt-card-body">
-              <h3 onclick="openTourDetail(this); return false;">2. 2-Day Phnom Kulen &amp; Koh Ker Motorbike Tour, Cambodia Jungle Temple Adventure</h3>
+              <h3 onclick="openTourDetail(this); return false;">2-Day Phnom Kulen &amp; Koh Ker Motorbike Tour – Cambodia Jungle Temple Adventure</h3>
               <ul class="bt-card-list">
                 <li>Motorbike ride through countryside and dense jungle</li>
                 <li>Swimming at Phnom Kulen's sacred waterfalls</li>
@@ -719,9 +733,9 @@ body:has(#burgerWrap.open) .wa-float{
               </ul>
             </div>
             <div class="bt-card-price">
-              <div class="bt-price"><span class="bt-currency">$</span>219</div>
+              <div class="bt-price"><span class="bt-currency">$</span>179</div>
               <div class="bt-price-note">*starting price</div>
-              <div class="bt-price-note">*per rider, group tour</div>
+              <div class="bt-price-note">*per person, group tour</div>
               <a href="#" class="bt-details" onclick="openTourDetail(this); return false;">
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                 <span>Details</span>
@@ -732,21 +746,22 @@ body:has(#burgerWrap.open) .wa-float{
           <article class="bt-card"
             data-full="Leave the familiar streets of Siem Reap behind as red dirt trails and rice fields unfold before your wheels. This full-day motorbike journey carries you through remote villages where daily life moves at its own gentle pace, all the way to Koh Ker — once the thriving 10th-century capital of the Khmer Empire, now reclaimed by jungle.||Arriving at Prasat Thom, its stepped pyramid rises dramatically from the tree line, offering a rare, uncrowded glimpse into Cambodia's ancient past. Explore the surrounding ruins, scattered like puzzle pieces of a forgotten empire, before the ride home — dusty, exhilarated, and full of stories worth telling."
             data-highlights="Scenic motorbike ride through rural Cambodia|Prasat Thom pyramid temple exploration|Jungle-covered ancient ruins|Rice fields &amp; remote village scenery|Guided by an experienced local rider"
-            data-included="Motorcycle, fuel &amp; experienced guide|Helmet|Lunch|Temple entrance fees"
-            data-excluded="Drinks|Personal travel insurance"
+            data-included="Hotel pickup and drop-off in Siem Reap|Motorbike and fuel|Experienced local motorbike guide|Safety helmet|Drinking water throughout the trip|Lunch|Guided visit to Koh Ker Temple|Countryside and local village exploration"
+            data-excluded="Koh Ker temple entrance ticket|Personal expenses|Breakfast and dinner|Snacks and additional drinks|Tips and gratuities|Travel insurance|Any services not mentioned in the inclusions"
             data-location="Koh Ker"
-            data-pricenote="The price is per rider, for a small group tour."
+            data-prices="1::169|2::99|3::89|4::79"
+            data-pricenote="Price per person depends on group size - see the rates above."
             data-seotitle="Koh Ker Temple Motorbike Day Tour – Ancient Khmer Capital from Siem Reap"
-            data-shortdesc="A full-day motorbike ride to the jungle-hidden Prasat Thom pyramid, once capital of the Khmer Empire.">
+            data-shortdesc="A full-day motorbike ride through rural Cambodia to the jungle-hidden pyramid temple of Prasat Thom, once the capital of the mighty Khmer Empire.">
             <div class="bt-card-thumb" data-images="../Image/Tour/Moto%20Tours/Kohker%20Pyramid/Kohker%20Pyramid%20%281%29.webp|../Image/Tour/Moto%20Tours/Kohker%20Pyramid/Kohker%20Pyramid%20%282%29.webp|../Image/Tour/Moto%20Tours/Kohker%20Pyramid/Kohker%20Pyramid%20%283%29.webp|../Image/Tour/Moto%20Tours/Kohker%20Pyramid/Kohker%20Pyramid%20%284%29.webp|../Image/Tour/Moto%20Tours/Kohker%20Pyramid/Kohker%20Pyramid%20%285%29.webp|../Image/Tour/Moto%20Tours/Kohker%20Pyramid/Kohker%20Pyramid%20%286%29.webp|../Image/Tour/Moto%20Tours/Kohker%20Pyramid/Kohker%20Pyramid%20%287%29.webp">
               <div class="bt-card-thumb-viewport">
                 <img src="../Image/Tour/Moto%20Tours/Kohker%20Pyramid/Kohker%20Pyramid%20%281%29.webp" alt="Koh Ker pyramid temple day tour by motorbike" loading="lazy" decoding="async">
                 <span class="bt-badge-location">📍 <span>Koh Ker</span></span>
-                <span class="bt-card-caption"><span class="bt-cat-icon">🏍️</span> <span>3. Koh Ker Pyramid Temple Day Tour</span></span>
+                <span class="bt-card-caption"><span class="bt-cat-icon">🏍️</span> <span>Koh Ker Pyramid Temple Day Tour</span></span>
               </div>
             </div>
             <div class="bt-card-body">
-              <h3 onclick="openTourDetail(this); return false;">3. Koh Ker Temple Motorbike Day Tour – Ancient Khmer Capital from Siem Reap</h3>
+              <h3 onclick="openTourDetail(this); return false;">Koh Ker Temple Motorbike Day Tour – Ancient Khmer Capital from Siem Reap</h3>
               <ul class="bt-card-list">
                 <li>Scenic motorbike ride through rural Cambodia</li>
                 <li>Prasat Thom pyramid temple exploration</li>
@@ -756,9 +771,9 @@ body:has(#burgerWrap.open) .wa-float{
               </ul>
             </div>
             <div class="bt-card-price">
-              <div class="bt-price"><span class="bt-currency">$</span>159</div>
+              <div class="bt-price"><span class="bt-currency">$</span>79</div>
               <div class="bt-price-note">*starting price</div>
-              <div class="bt-price-note">*per rider, group tour</div>
+              <div class="bt-price-note">*per person, group tour</div>
               <a href="#" class="bt-details" onclick="openTourDetail(this); return false;">
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                 <span>Details</span>
@@ -767,23 +782,24 @@ body:has(#burgerWrap.open) .wa-float{
           </article>
 
           <article class="bt-card"
-            data-full="This afternoon adventure begins with the hum of a Honda Dream motorbike carrying you east out of Siem Reap, into a Cambodia most travelers never see. Pass a bustling local market and school, then ride alongside farmers tending vivid green rice paddies. A stop at a local handicraft workshop reveals the art of weaving traditional Cambodian baskets by hand.||The road continues past the ancient Wat Chedei pagoda and a fascinating lotus farm, where artisans transform lotus fibers into one of the world's rarest fabrics. Lunch is enjoyed lakeside at a peaceful water reservoir before the real magic begins: an hour's ride to Kampong Phluk, a stilt-house village rising from the Tonle Sap Lake. Trade your motorbike for a boat and drift through this floating community as the sun dips low, painting the water gold — a photographer's dream and a fitting finale to a day steeped in rural Cambodian life."
+            data-full="This afternoon adventure begins with the hum of a Honda Dream motorbike carrying you east out of Siem Reap, into a Cambodia most travelers never see. Pass a bustling local market and school, then ride alongside farmers tending vivid green rice paddies. A stop at a local handicraft workshop reveals the art of weaving traditional Cambodian baskets by hand.||The road continues past the ancient Wat Chedei pagoda and a fascinating lotus farm, where artisans transform lotus fibers into one of the world's rarest fabrics. Lunch is enjoyed lakeside at a peaceful water reservoir before the real magic begins: an hour's ride to Kampong Phluk, a stilt-house village rising from the Tonle Sap Lake. Trade your motorbike for a boat and drift through this floating community as the sun dips low, painting the water gold."
             data-highlights="Local market &amp; village school visit|Traditional lotus farm &amp; handmade lotus fabric workshop|Ancient Wat Chedei pagoda|Cambodian basket-weaving craft demonstration|Sunset boat cruise over Tonle Sap Lake"
-            data-included="Motorbike &amp; driver-guide|Boat ticket|Bottled water &amp; soft drinks|Snacks &amp; local bites|Hotel pick-up &amp; drop-off"
-            data-excluded="Main restaurant meal (paid individually)"
+            data-included="Hotel pickup and drop-off in Siem Reap|Honda Dream motorbike and fuel|Experienced local motorbike guide|Safety helmet|Visit to a local market and countryside villages|Traditional basket-weaving workshop visit|Wat Chedei pagoda visit|Lotus silk farm visit|Lunch by the water reservoir|Boat trip through Kampong Phluk floating village|Drinking water throughout the trip"
+            data-excluded="Tonle Sap Lake / Kampong Phluk entrance fee|Personal expenses|Snacks and additional drinks|Tips and gratuities|Travel insurance|Any services not mentioned in the inclusions"
             data-location="Kampong Phluk, Tonlé Sap Lake"
-            data-pricenote="The price is per rider, for a small group tour."
+            data-prices="1::89|2::59|3::49|4::39"
+            data-pricenote="Price per person depends on group size - see the rates above."
             data-seotitle="Kampong Phluk Floating Village &amp; Tonle Sap Sunset Motorbike Tour, Siem Reap"
-            data-shortdesc="Ride past rice fields and pagodas, then board a boat into Kampong Phluk's floating village for a Tonle Sap sunset.">
+            data-shortdesc="Cruise past rice fields and ancient pagodas by motorbike before boarding a boat into the floating village of Kampong Phluk, ending with a golden sunset over the Tonle Sap Lake.">
             <div class="bt-card-thumb" data-images="../Image/Tour/Moto%20Tours/Floating%20Village/Floating%20%281%29.webp|../Image/Tour/Moto%20Tours/Floating%20Village/Floating%20%282%29.webp|../Image/Tour/Moto%20Tours/Floating%20Village/Floating%20%283%29.webp|../Image/Tour/Moto%20Tours/Floating%20Village/Floating%20%284%29.webp|../Image/Tour/Moto%20Tours/Floating%20Village/Floating%20%285%29.webp|../Image/Tour/Moto%20Tours/Floating%20Village/Floating%20%286%29.webp|../Image/Tour/Moto%20Tours/Floating%20Village/Floating%20%287%29.webp">
               <div class="bt-card-thumb-viewport">
                 <img src="../Image/Tour/Moto%20Tours/Floating%20Village/Floating%20%281%29.webp" alt="Kampong Phluk floating village sunset motorbike tour" loading="lazy" decoding="async">
                 <span class="bt-badge-location">📍 <span>Kampong Phluk, Tonlé Sap Lake</span></span>
-                <span class="bt-card-caption"><span class="bt-cat-icon">🏍️</span> <span>4. Floating Village Sunset Motorbike Tour</span></span>
+                <span class="bt-card-caption"><span class="bt-cat-icon">🏍️</span> <span>Floating Village Sunset Motorbike Tour</span></span>
               </div>
             </div>
             <div class="bt-card-body">
-              <h3 onclick="openTourDetail(this); return false;">4. Kampong Phluk Floating Village &amp; Tonle Sap Sunset Motorbike Tour, Siem Reap</h3>
+              <h3 onclick="openTourDetail(this); return false;">Kampong Phluk Floating Village &amp; Tonle Sap Sunset Motorbike Tour, Siem Reap</h3>
               <ul class="bt-card-list">
                 <li>Local market &amp; village school visit</li>
                 <li>Traditional lotus farm &amp; handmade lotus fabric workshop</li>
@@ -793,9 +809,9 @@ body:has(#burgerWrap.open) .wa-float{
               </ul>
             </div>
             <div class="bt-card-price">
-              <div class="bt-price"><span class="bt-currency">$</span>99</div>
+              <div class="bt-price"><span class="bt-currency">$</span>39</div>
               <div class="bt-price-note">*starting price</div>
-              <div class="bt-price-note">*per rider, group tour</div>
+              <div class="bt-price-note">*per person, group tour</div>
               <a href="#" class="bt-details" onclick="openTourDetail(this); return false;">
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                 <span>Details</span>
@@ -806,21 +822,22 @@ body:has(#burgerWrap.open) .wa-float{
           <article class="bt-card" id="tour-3day-battambang"
             data-full="This is a road trip built for those chasing the real Cambodia. Setting out from Siem Reap, your motorbike traces backroads through some of the country's most beautiful countryside, rolling past rice paddies and villages where life unfolds unhurried and unposed.||As the first day fades, witness one of nature's great spectacles: thousands of bats pouring from the Bat Cave into the darkening sky. Day two brings you into Battambang, where you'll ride the legendary Bamboo Train, visit a centuries-old temple, and unwind beside the still waters of Kamping Puoy Lake. With comfortable accommodation each night and every activity included, this three-day escape blends adventure, culture, and countryside serenity into one unforgettable ride."
             data-highlights="Scenic motorbike ride from Siem Reap to Battambang|Bat Cave sunset spectacle|Ride on the iconic Bamboo Train|Ancient temple visit|Kamping Puoy Lake &amp; rural village landscapes"
-            data-included="Motorcycle, fuel &amp; experienced guide|Meals &amp; helmet|2 nights' accommodation|Entrance fees|All listed activities (Bat Cave, Bamboo Train, Kamping Puoy Lake)"
-            data-excluded="Extra drinks|Personal travel insurance"
+            data-included="Hotel pickup and drop-off in Siem Reap|Motorbike and fuel throughout the trip|Experienced local motorbike guide|Safety helmet|Two nights' accommodation|Bat Cave sunset experience|Bamboo Train ride in Battambang|Visit to an ancient temple|Visit to Kamping Puoy Lake|Lunch during the tour|Drinking water throughout the trip|Local countryside and village exploration"
+            data-excluded="Temple entrance fees, if applicable|Breakfast and dinner|Personal expenses|Snacks and additional drinks|Tips and gratuities|Travel insurance|Any services not mentioned in the inclusions"
             data-location="Battambang"
-            data-pricenote="The price is per rider, for a small group tour."
+            data-prices="1::499|2::399|3::379|4::369"
+            data-pricenote="Price per person depends on group size - see the rates above."
             data-seotitle="3-Day Siem Reap to Battambang Motorbike Tour – Bat Cave, Bamboo Train &amp; Rural Cambodia"
-            data-shortdesc="A three-day motorbike trip to Battambang featuring the Bat Cave sunset and a ride on the Bamboo Train.">
+            data-shortdesc="A three-day motorbike journey from Siem Reap to Battambang, featuring the famous Bat Cave sunset, a ride on the Bamboo Train, and Cambodia's most scenic backroads.">
             <div class="bt-card-thumb" data-images="../Image/Tour/Moto%20Tours/Battambang/Battambang%20%281%29.webp|../Image/Tour/Moto%20Tours/Battambang/Battambang%20%282%29.webp|../Image/Tour/Moto%20Tours/Battambang/Battambang%20%283%29.webp|../Image/Tour/Moto%20Tours/Battambang/Battambang%20%284%29.webp|../Image/Tour/Moto%20Tours/Battambang/Battambang%20%285%29.webp|../Image/Tour/Moto%20Tours/Battambang/Battambang%20%286%29.webp|../Image/Tour/Moto%20Tours/Battambang/Battambang%20%287%29.webp">
               <div class="bt-card-thumb-viewport">
                 <img src="../Image/Tour/Moto%20Tours/Battambang/Battambang%20%281%29.webp" alt="Battambang motorbike adventure, Bat Cave and Bamboo Train" loading="lazy" decoding="async">
                 <span class="bt-badge-location">📍 <span>Battambang</span></span>
-                <span class="bt-card-caption"><span class="bt-cat-icon">🏍️</span> <span>5. Battambang Motorbike Adventure</span></span>
+                <span class="bt-card-caption"><span class="bt-cat-icon">🏍️</span> <span>Battambang Motorbike Adventure</span></span>
               </div>
             </div>
             <div class="bt-card-body">
-              <h3 onclick="openTourDetail(this); return false;">5. 3-Day Siem Reap to Battambang Motorbike Tour – Bat Cave, Bamboo Train &amp; Rural Cambodia</h3>
+              <h3 onclick="openTourDetail(this); return false;">3-Day Siem Reap to Battambang Motorbike Tour – Bat Cave, Bamboo Train &amp; Rural Cambodia</h3>
               <ul class="bt-card-list">
                 <li>Scenic motorbike ride from Siem Reap to Battambang</li>
                 <li>Bat Cave sunset spectacle</li>
@@ -830,9 +847,9 @@ body:has(#burgerWrap.open) .wa-float{
               </ul>
             </div>
             <div class="bt-card-price">
-              <div class="bt-price"><span class="bt-currency">$</span>419</div>
+              <div class="bt-price"><span class="bt-currency">$</span>369</div>
               <div class="bt-price-note">*starting price</div>
-              <div class="bt-price-note">*per rider, group tour</div>
+              <div class="bt-price-note">*per person, group tour</div>
               <a href="#" class="bt-details" onclick="openTourDetail(this); return false;">
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                 <span>Details</span>
@@ -903,7 +920,7 @@ function $(id){return root.querySelector("#"+id);}
 
   var tours = {
     '1': {
-      num: '1.', title: 'Siem Reap Motorbike Tour to Phnom Kulen Mountain & Waterfall, Local Village Experience',
+      num: '', title: 'Siem Reap Motorbike Tour to Phnom Kulen Mountain & Waterfall – Local Village Experience',
       map: 'Phnom Kulen National Park, Cambodia',
       mapStops: [
         'Siem Reap, Cambodia',
@@ -928,7 +945,7 @@ function $(id){return root.querySelector("#"+id);}
       ]
     },
     '2': {
-      num: '2.', title: '2-Day Phnom Kulen & Koh Ker Motorbike Tour, Cambodia Jungle Temple Adventure',
+      num: '', title: '2-Day Phnom Kulen & Koh Ker Motorbike Tour – Cambodia Jungle Temple Adventure',
       map: 'Koh Ker, Cambodia',
       mapStops: [
         'Siem Reap, Cambodia',
@@ -947,7 +964,7 @@ function $(id){return root.querySelector("#"+id);}
       ]
     },
     '3': {
-      num: '3.', title: 'Koh Ker Temple Motorbike Day Tour – Ancient Khmer Capital from Siem Reap',
+      num: '', title: 'Koh Ker Temple Motorbike Day Tour – Ancient Khmer Capital from Siem Reap',
       map: 'Koh Ker, Cambodia',
       mapStops: [
         'Siem Reap, Cambodia',
@@ -964,7 +981,7 @@ function $(id){return root.querySelector("#"+id);}
       ]
     },
     '4': {
-      num: '4.', title: 'Kampong Phluk Floating Village & Tonle Sap Sunset Motorbike Tour, Siem Reap',
+      num: '', title: 'Kampong Phluk Floating Village & Tonle Sap Sunset Motorbike Tour, Siem Reap',
       map: 'Kampong Phluk, Cambodia',
       mapStops: [
         'Siem Reap, Cambodia',
@@ -982,7 +999,7 @@ function $(id){return root.querySelector("#"+id);}
       ]
     },
     '5': {
-      num: '5.', title: '3-Day Siem Reap to Battambang Motorbike Tour – Bat Cave, Bamboo Train & Rural Cambodia',
+      num: '', title: '3-Day Siem Reap to Battambang Motorbike Tour – Bat Cave, Bamboo Train & Rural Cambodia',
       map: 'Battambang, Cambodia',
       mapStops: [
         'Siem Reap, Cambodia',
@@ -1008,7 +1025,7 @@ function $(id){return root.querySelector("#"+id);}
     if(!tour) return;
     currentTourId = id;
 
-    subtitle.textContent = '— ' + tour.num + ' ' + tour.title;
+    subtitle.textContent = '— ' + tour.title;
     if(triggerNum) triggerNum.textContent = tour.num;
     if(triggerTitle) triggerTitle.textContent = tour.title;
 
@@ -1204,13 +1221,13 @@ function $(id){return root.querySelector("#"+id);}
       <div class="tour-select-heading" data-i18n="tr_options">Tour Options & Highlights</div>
       <div class="tour-select-custom" id="tourSelectCustom">
         <button type="button" class="tour-select-trigger" id="tourSelectTrigger" aria-haspopup="listbox" aria-expanded="false">
-          <span class="tour-select-current"><strong>1.</strong> <span class="tour-select-current-title">Angkor Sunrise Bike Tour with Picnic Breakfast and Lunch</span></span>
+          <span class="tour-select-current"><span class="tour-select-current-title">Angkor Sunrise Bike Tour with Picnic Breakfast and Lunch</span></span>
           <svg class="tour-select-chevron" width="14" height="9" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 1l6 6 6-6"/></svg>
         </button>
         <ul class="tour-select-list" id="tourSelectList" role="listbox" hidden>
-          <li role="option" data-value="1" class="tour-select-option active"><strong>1.</strong> Angkor Sunrise Bike Tour with Picnic Breakfast and Lunch</li>
-          <li role="option" data-value="2" class="tour-select-option"><strong>2.</strong> Bike of the Angkor Temple &amp; History Tour with Lunch</li>
-          <li role="option" data-value="3" class="tour-select-option"><strong>3.</strong> Countryside at Twilight Bike Tour with Sunset Drinks</li>
+          <li role="option" data-value="1" class="tour-select-option active">Angkor Sunrise Bike Tour with Picnic Breakfast and Lunch</li>
+          <li role="option" data-value="2" class="tour-select-option">Bike of the Angkor Temple &amp; History Tour with Lunch</li>
+          <li role="option" data-value="3" class="tour-select-option">Countryside at Twilight Bike Tour with Sunset Drinks</li>
         </ul>
       </div>
     </div>
@@ -1219,7 +1236,7 @@ function $(id){return root.querySelector("#"+id);}
     <div class="bt-layout" style="grid-template-columns:225px 1fr;gap:16px;">
       <div class="bt-sidebar-col">
         <div class="bt-itinerary" id="btItinerary">
-          <h4 class="bt-sidebar-title"><span data-i18n="bt_itinerary">Itinerary</span> <span class="bt-itin-subtitle">— 1. Angkor Sunrise Bike Tour with Picnic Breakfast and Lunch</span></h4>
+          <h4 class="bt-sidebar-title"><span data-i18n="bt_itinerary">Itinerary</span> <span class="bt-itin-subtitle">— Angkor Sunrise Bike Tour with Picnic Breakfast and Lunch</span></h4>
           <ol class="bt-itin-list" id="btItinList">
             <li class="bt-itin-item bt-itin-endpoint">
 
@@ -1346,11 +1363,11 @@ function $(id){return root.querySelector("#"+id);}
                 <img src="../Image/Tour/Bike%20tours/Angkor%20Sunrise/Angkor%20Sunrise%20%281%29.webp" alt="Angkor Wat sunrise bike tour with picnic breakfast and Khmer lunch" loading="lazy" decoding="async">
                 <span class="bt-badge-location">📍 <span>Angkor Archaeological Park</span></span>
                 <span class="bt-card-caption"><span class="bt-cat-icon">🚲</span> <span>
-                  1. Angkor Sunrise Bike Tour</span></span>
+                  Angkor Sunrise Bike Tour</span></span>
               </div>
             </div>
             <div class="bt-card-body">
-              <h3 onclick="openTourDetail(this); return false;">1. Angkor Sunrise Bike Tour with Picnic Breakfast and Lunch</h3>
+              <h3 onclick="openTourDetail(this); return false;">Angkor Sunrise Bike Tour with Picnic Breakfast and Lunch</h3>
               <ul class="bt-card-list">
                 <li>Watch sunrise over Angkor Wat, then cycle jungle trails to Bayon and Ta Prohm</li>
                 <li>Private picnic breakfast &amp; authentic Khmer lunch along the way</li>
@@ -1386,11 +1403,11 @@ function $(id){return root.querySelector("#"+id);}
               <div class="bt-card-thumb-viewport">
                 <img src="../Image/Tour/Bike%20tours/Bike%20of%20the%20Angkor/Bike%20of%20the%20Angkor%20%281%29.webp" alt="Angkor temple mountain bike tour to Angkor Wat, Bayon and Ta Prohm with lunch" loading="lazy" decoding="async">
                 <span class="bt-badge-location">📍 <span>Angkor Archaeological Park</span></span>
-                <span class="bt-card-caption"><span class="bt-cat-icon">🚲</span> <span>2. Bike of the Angkor Temple &amp; History Tour</span></span>
+                <span class="bt-card-caption"><span class="bt-cat-icon">🚲</span> <span>Bike of the Angkor Temple &amp; History Tour</span></span>
               </div>
             </div>
             <div class="bt-card-body">
-              <h3 onclick="openTourDetail(this); return false;">2. Bike of the Angkor Temple &amp; History Tour with Lunch</h3>
+              <h3 onclick="openTourDetail(this); return false;">Bike of the Angkor Temple &amp; History Tour with Lunch</h3>
               <ul class="bt-card-list">
                 <li>Cycle Angkor's back roads and jungle trails with an expert local guide</li>
                 <li>Angkor Wat, Bayon's stone faces, and the tree-covered ruins of Ta Prohm</li>
@@ -1426,11 +1443,11 @@ function $(id){return root.querySelector("#"+id);}
               <div class="bt-card-thumb-viewport">
                 <img src="../Image/Tour/Bike%20tours/Countryside/Countryside%20%281%29.webp" alt="Siem Reap countryside sunset bike tour with sunset drinks" loading="lazy" decoding="async">
                 <span class="bt-badge-location">📍 <span>Siem Reap Countryside</span></span>
-                <span class="bt-card-caption"><span class="bt-cat-icon">🚲</span> <span>3. Countryside at Twilight Bike Tour</span></span>
+                <span class="bt-card-caption"><span class="bt-cat-icon">🚲</span> <span>Countryside at Twilight Bike Tour</span></span>
               </div>
             </div>
             <div class="bt-card-body">
-              <h3 onclick="openTourDetail(this); return false;">3. Countryside at Twilight Bike Tour with Sunset Drinks</h3>
+              <h3 onclick="openTourDetail(this); return false;">Countryside at Twilight Bike Tour with Sunset Drinks</h3>
               <ul class="bt-card-list">
                 <li>Cycle past rice fields, duck farms, and a bustling local market</li>
                 <li>Genuine village life south of Siem Reap, away from the crowds</li>
@@ -1511,7 +1528,7 @@ function $(id){return root.querySelector("#"+id);}
 
   var tours = {
     '1': {
-      num: '1.', title: 'Angkor Sunrise Bike Tour with Picnic Breakfast and Lunch',
+      num: '', title: 'Angkor Sunrise Bike Tour with Picnic Breakfast and Lunch',
       map: 'Angkor Wat, Cambodia',
       mapStops: [
         'Siem Reap, Cambodia',
@@ -1533,7 +1550,7 @@ function $(id){return root.querySelector("#"+id);}
       ]
     },
     '2': {
-      num: '2.', title: 'Bike of the Angkor Temple & History Tour with Lunch',
+      num: '', title: 'Bike of the Angkor Temple & History Tour with Lunch',
       map: 'Angkor Wat, Cambodia',
       mapStops: [
         'Siem Reap, Cambodia',
@@ -1554,7 +1571,7 @@ function $(id){return root.querySelector("#"+id);}
       ]
     },
     '3': {
-      num: '3.', title: 'Countryside at Twilight Bike Tour with Sunset Drinks',
+      num: '', title: 'Countryside at Twilight Bike Tour with Sunset Drinks',
       map: 'Siem Reap, Cambodia',
       mapStops: [
         'Siem Reap, Cambodia',
@@ -1578,7 +1595,7 @@ function $(id){return root.querySelector("#"+id);}
     if(!tour) return;
     currentTourId = id;
 
-    subtitle.textContent = '— ' + tour.num + ' ' + tour.title;
+    subtitle.textContent = '— ' + tour.title;
     if(triggerNum) triggerNum.textContent = tour.num;
     if(triggerTitle) triggerTitle.textContent = tour.title;
 
@@ -1774,13 +1791,13 @@ function $(id){return root.querySelector("#"+id);}
       <div class="tour-select-heading" data-i18n="tr_options">Tour Options & Highlights</div>
       <div class="tour-select-custom" id="tourSelectCustom">
         <button type="button" class="tour-select-trigger" id="tourSelectTrigger" aria-haspopup="listbox" aria-expanded="false">
-          <span class="tour-select-current"><strong>1.</strong> <span class="tour-select-current-title">Angkor Sunrise Bike Tour with Picnic Breakfast and Lunch</span></span>
+          <span class="tour-select-current"><span class="tour-select-current-title">Angkor Sunrise Bike Tour with Picnic Breakfast and Lunch</span></span>
           <svg class="tour-select-chevron" width="14" height="9" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 1l6 6 6-6"/></svg>
         </button>
         <ul class="tour-select-list" id="tourSelectList" role="listbox" hidden>
-          <li role="option" data-value="1" class="tour-select-option active"><strong>1.</strong> Angkor Sunrise Bike Tour with Picnic Breakfast and Lunch</li>
-          <li role="option" data-value="2" class="tour-select-option"><strong>2.</strong> Bike of the Angkor Temple &amp; History Tour with Lunch</li>
-          <li role="option" data-value="3" class="tour-select-option"><strong>3.</strong> Countryside at Twilight Bike Tour with Sunset Drinks</li>
+          <li role="option" data-value="1" class="tour-select-option active">Angkor Sunrise Bike Tour with Picnic Breakfast and Lunch</li>
+          <li role="option" data-value="2" class="tour-select-option">Bike of the Angkor Temple &amp; History Tour with Lunch</li>
+          <li role="option" data-value="3" class="tour-select-option">Countryside at Twilight Bike Tour with Sunset Drinks</li>
         </ul>
       </div>
     </div>
@@ -1789,7 +1806,7 @@ function $(id){return root.querySelector("#"+id);}
     <div class="bt-layout" style="grid-template-columns:225px 1fr;gap:16px;">
       <div class="bt-sidebar-col">
         <div class="bt-itinerary" id="btItinerary">
-          <h4 class="bt-sidebar-title"><span data-i18n="bt_itinerary">Itinerary</span> <span class="bt-itin-subtitle">— 1. Angkor Sunrise Bike Tour with Picnic Breakfast and Lunch</span></h4>
+          <h4 class="bt-sidebar-title"><span data-i18n="bt_itinerary">Itinerary</span> <span class="bt-itin-subtitle">— Angkor Sunrise Bike Tour with Picnic Breakfast and Lunch</span></h4>
           <ol class="bt-itin-list" id="btItinList">
             <li class="bt-itin-item bt-itin-endpoint">
 
@@ -1916,11 +1933,11 @@ function $(id){return root.querySelector("#"+id);}
                 <img src="../Image/Tour/EBike%20Tours/Angkor%20Sunrise/E-Bike%20Tour%20%281%29.webp" alt="Angkor Wat sunrise e-bike tour with picnic breakfast and Khmer lunch" loading="lazy" decoding="async">
                 <span class="bt-badge-location">📍 <span>Angkor Archaeological Park</span></span>
                 <span class="bt-card-caption"><span class="bt-cat-icon">⚡</span> <span>
-                  1. Angkor Sunrise E-Bike Tour</span></span>
+                  Angkor Sunrise E-Bike Tour</span></span>
               </div>
             </div>
             <div class="bt-card-body">
-              <h3 onclick="openTourDetail(this); return false;">1. Angkor Sunrise E-Bike Tour with Picnic Breakfast and Lunch</h3>
+              <h3 onclick="openTourDetail(this); return false;">Angkor Sunrise E-Bike Tour with Picnic Breakfast and Lunch</h3>
               <ul class="bt-card-list">
                 <li>Watch sunrise over Angkor Wat, then ride jungle trails to Bayon and Ta Prohm</li>
                 <li>Private picnic breakfast &amp; authentic Khmer lunch along the way</li>
@@ -1956,11 +1973,11 @@ function $(id){return root.querySelector("#"+id);}
               <div class="bt-card-thumb-viewport">
                 <img src="../Image/Tour/EBike%20Tours/Bike%20of%20the%20Angkor/E-Bike%20Tour%20%285%29.webp" alt="Angkor temple e-bike tour to Angkor Wat, Bayon and Ta Prohm with lunch" loading="lazy" decoding="async">
                 <span class="bt-badge-location">📍 <span>Angkor Archaeological Park</span></span>
-                <span class="bt-card-caption"><span class="bt-cat-icon">⚡</span> <span>2. E-Bike of the Angkor Temple &amp; History Tour</span></span>
+                <span class="bt-card-caption"><span class="bt-cat-icon">⚡</span> <span>E-Bike of the Angkor Temple &amp; History Tour</span></span>
               </div>
             </div>
             <div class="bt-card-body">
-              <h3 onclick="openTourDetail(this); return false;">2. E-Bike of the Angkor Temple &amp; History Tour with Lunch</h3>
+              <h3 onclick="openTourDetail(this); return false;">E-Bike of the Angkor Temple &amp; History Tour with Lunch</h3>
               <ul class="bt-card-list">
                 <li>Ride Angkor's back roads and jungle trails with an expert local guide</li>
                 <li>Angkor Wat, Bayon's stone faces, and the tree-covered ruins of Ta Prohm</li>
@@ -1996,11 +2013,11 @@ function $(id){return root.querySelector("#"+id);}
               <div class="bt-card-thumb-viewport">
                 <img src="../Image/Tour/EBike%20Tours/Countryside/E-Bike%20Tour%20%281%29.png" alt="Siem Reap countryside sunset e-bike tour with sunset drinks" loading="lazy" decoding="async">
                 <span class="bt-badge-location">📍 <span>Siem Reap Countryside</span></span>
-                <span class="bt-card-caption"><span class="bt-cat-icon">⚡</span> <span>3. Countryside at Twilight E-Bike Tour</span></span>
+                <span class="bt-card-caption"><span class="bt-cat-icon">⚡</span> <span>Countryside at Twilight E-Bike Tour</span></span>
               </div>
             </div>
             <div class="bt-card-body">
-              <h3 onclick="openTourDetail(this); return false;">3. Countryside at Twilight E-Bike Tour with Sunset Drinks</h3>
+              <h3 onclick="openTourDetail(this); return false;">Countryside at Twilight E-Bike Tour with Sunset Drinks</h3>
               <ul class="bt-card-list">
                 <li>Ride past rice fields, duck farms, and a bustling local market</li>
                 <li>Genuine village life south of Siem Reap, away from the crowds</li>
@@ -2081,7 +2098,7 @@ function $(id){return root.querySelector("#"+id);}
 
   var tours = {
     '1': {
-      num: '1.', title: 'Angkor Sunrise Bike Tour with Picnic Breakfast and Lunch',
+      num: '', title: 'Angkor Sunrise Bike Tour with Picnic Breakfast and Lunch',
       map: 'Angkor Wat, Cambodia',
       mapStops: [
         'Siem Reap, Cambodia',
@@ -2103,7 +2120,7 @@ function $(id){return root.querySelector("#"+id);}
       ]
     },
     '2': {
-      num: '2.', title: 'Bike of the Angkor Temple & History Tour with Lunch',
+      num: '', title: 'Bike of the Angkor Temple & History Tour with Lunch',
       map: 'Angkor Wat, Cambodia',
       mapStops: [
         'Siem Reap, Cambodia',
@@ -2124,7 +2141,7 @@ function $(id){return root.querySelector("#"+id);}
       ]
     },
     '3': {
-      num: '3.', title: 'Countryside at Twilight Bike Tour with Sunset Drinks',
+      num: '', title: 'Countryside at Twilight Bike Tour with Sunset Drinks',
       map: 'Siem Reap, Cambodia',
       mapStops: [
         'Siem Reap, Cambodia',
@@ -2148,7 +2165,7 @@ function $(id){return root.querySelector("#"+id);}
     if(!tour) return;
     currentTourId = id;
 
-    subtitle.textContent = '— ' + tour.num + ' ' + tour.title;
+    subtitle.textContent = '— ' + tour.title;
     if(triggerNum) triggerNum.textContent = tour.num;
     if(triggerTitle) triggerTitle.textContent = tour.title;
 
@@ -2421,8 +2438,9 @@ function $(id){return root.querySelector("#"+id);}
               <ul class="tl-bullets" id="tourLightboxHighlights"></ul>
             </section>
 
+
             <section class="tl-section" id="tlItinerarySection">
-              <h4>Details</h4>
+              <h4>Tour Itinerary</h4>
               <p class="tl-desc" id="tourLightboxDesc"></p>
               <ul class="tl-itinerary" id="tourLightboxItinerary"></ul>
             </section>
@@ -2445,14 +2463,9 @@ function $(id){return root.querySelector("#"+id);}
           <div class="tl-sidebar">
             <h3 id="tourLightboxTitle"></h3>
             <div class="tl-price" id="tourLightboxPrice"></div>
-
-            <div class="tl-field" id="tlSeoField">
-              <p class="tl-field-label">SEO Title</p>
-              <p class="tl-field-value" id="tourLightboxSeoTitle"></p>
-            </div>
+            <div class="tl-tiers" id="tourLightboxTiers" style="display:none;margin:2px 0 14px;font-size:.88rem;"></div>
 
             <div class="tl-field" id="tlShortDescField">
-              <p class="tl-field-label">Short Description</p>
               <p class="tl-field-value" id="tourLightboxShortDesc"></p>
             </div>
 
@@ -2527,8 +2540,6 @@ function $(id){return root.querySelector("#"+id);}
     title: document.getElementById('tourLightboxTitle'),
     price: document.getElementById('tourLightboxPrice'),
     priceNoteText: document.getElementById('tourLightboxPriceNoteText'),
-    seoTitle: document.getElementById('tourLightboxSeoTitle'),
-    seoField: document.getElementById('tlSeoField'),
     shortDesc: document.getElementById('tourLightboxShortDesc'),
     shortDescField: document.getElementById('tlShortDescField'),
     meta: document.getElementById('tourLightboxMeta'),
@@ -2536,6 +2547,7 @@ function $(id){return root.querySelector("#"+id);}
     highlights: document.getElementById('tourLightboxHighlights'),
     highlightsSection: document.getElementById('tlHighlightsSection'),
     desc: document.getElementById('tourLightboxDesc'),
+    tiers: document.getElementById('tourLightboxTiers'),
     itinerary: document.getElementById('tourLightboxItinerary'),
     itinerarySection: document.getElementById('tlItinerarySection'),
     included: document.getElementById('tourLightboxIncludedList'),
@@ -2689,7 +2701,6 @@ function $(id){return root.querySelector("#"+id);}
       var tourStart = card.getAttribute('data-tourstart') || '';
       var distance = card.getAttribute('data-distance') || '';
       var priceNoteText = card.getAttribute('data-pricenote') || 'The price is per person. Our group\'s size is nice and small.';
-      var seoTitle = card.getAttribute('data-seotitle') || '';
       var shortDesc = card.getAttribute('data-shortdesc') || (items.length ? items[0] : '');
 
       // Gallery — build every thumbnail in a DocumentFragment so it's a single
@@ -2719,10 +2730,27 @@ function $(id){return root.querySelector("#"+id);}
       el.location.style.display = locationBadge ? '' : 'none';
       el.title.textContent = titleFull;
       el.price.innerHTML = priceHTML;
+      var tiersAttr = card.getAttribute('data-prices') || '';
+      el.tiers.innerHTML = '';
+      if (tiersAttr) {
+        var tHead = document.createElement('div');
+        tHead.textContent = 'Price per person, by group size';
+        tHead.style.cssText = 'font-weight:700;margin-bottom:6px;';
+        el.tiers.appendChild(tHead);
+        tiersAttr.split('|').forEach(function(pair){
+          var bits = pair.split('::');
+          var row = document.createElement('div');
+          row.style.cssText = 'display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px dotted rgba(0,0,0,0.15);';
+          var l = document.createElement('span'); l.textContent = bits[0] + (bits[0] === '1' ? ' person' : ' people');
+          var r = document.createElement('strong'); r.textContent = '$' + bits[1];
+          row.appendChild(l); row.appendChild(r);
+          el.tiers.appendChild(row);
+        });
+        el.tiers.style.display = '';
+      } else {
+        el.tiers.style.display = 'none';
+      }
       el.priceNoteText.textContent = priceNoteText;
-
-      el.seoTitle.textContent = seoTitle;
-      el.seoField.style.display = seoTitle ? '' : 'none';
       el.shortDesc.textContent = shortDesc;
       el.shortDescField.style.display = shortDesc ? '' : 'none';
 
@@ -2754,6 +2782,18 @@ function $(id){return root.querySelector("#"+id);}
       // Details / itinerary
       el.desc.innerHTML = '';
       el.itinerary.innerHTML = '';
+      if (fullDesc){
+        var descFrag = document.createDocumentFragment();
+        fullDesc.split('||').forEach(function(para){
+          var p = document.createElement('p');
+          p.textContent = para.trim();
+          descFrag.appendChild(p);
+        });
+        el.desc.appendChild(descFrag);
+        el.desc.style.display = '';
+      } else {
+        el.desc.style.display = 'none';
+      }
       var itinItems = itineraryAttr ? itineraryAttr.split('||').map(function(s){return s.trim();}).filter(Boolean) : [];
       if (itinItems.length){
         var itinFrag = document.createDocumentFragment();
@@ -2773,20 +2813,8 @@ function $(id){return root.querySelector("#"+id);}
           itinFrag.appendChild(li);
         });
         el.itinerary.appendChild(itinFrag);
-        el.desc.style.display = 'none';
         el.itinerary.style.display = '';
-      } else if (fullDesc) {
-        var descFrag = document.createDocumentFragment();
-        fullDesc.split('||').forEach(function(para){
-          var p = document.createElement('p');
-          p.textContent = para.trim();
-          descFrag.appendChild(p);
-        });
-        el.desc.appendChild(descFrag);
-        el.desc.style.display = '';
-        el.itinerary.style.display = 'none';
       } else {
-        el.desc.style.display = 'none';
         el.itinerary.style.display = 'none';
       }
       el.itinerarySection.style.display = (itinItems.length || fullDesc) ? '' : 'none';
