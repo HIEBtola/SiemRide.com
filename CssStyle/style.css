@@ -186,7 +186,7 @@
   }
   .dd-wrap.open .dd-panel{max-height:520px;opacity:1;overflow-y:auto;}
 
-  /* language picker opens on hover for mouse/trackpad users — no click needed */
+  /* language picker opens on hover for mouse/trackpad users,  no click needed */
   @media (hover:hover) and (pointer:fine){
     #langWrap:hover .lang-panel{max-height:520px;opacity:1;overflow-y:auto;}
   }
@@ -384,7 +384,7 @@
   }
   .panel-contact-text{flex:1;min-width:0;}
 
-  /* Follow Us — 2-column icon+label buttons */
+  /* Follow Us,  2-column icon+label buttons */
   .panel-social-grid{
     display:grid;grid-template-columns:1fr 1fr;gap:8px;
   }
@@ -872,7 +872,7 @@
     .rides-sort{width:100%;}
   }
 
-  /* grid view (toggled via JS) — vertical cards in a responsive grid */
+  /* grid view (toggled via JS),  vertical cards in a responsive grid */
   .package-grid.view-grid{
     display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:22px;
   }
@@ -1257,25 +1257,31 @@
   }
   .review-card:hover{transform:translateY(-5px);box-shadow:0 20px 36px rgba(18,49,43,0.12);}
   .review-top{display:flex;align-items:center;justify-content:space-between;}
-  .stars{position:relative;color:var(--gold);display:flex;gap:2px;}
+  .stars{position:relative;color:var(--gold);display:flex;gap:2px;align-items:center;}
+  .stars svg{display:block;filter:drop-shadow(0 1px 1px rgba(0,0,0,0.12));}
   .review-date{font-size:0.72rem;color:var(--ink-soft);opacity:0.75;}
   .review-card p{position:relative;font-size:0.94rem;color:var(--ink-soft);font-style:italic;
     margin:16px 0 20px;line-height:1.55;}
   .reviewer{position:relative;display:flex;align-items:center;flex-wrap:wrap;gap:12px;}
   .reviewer-info{flex:1;min-width:0;}
   .avatar-photo{
-    width:40px;height:40px;border-radius:50%;flex-shrink:0;
-    object-fit:cover;border:2px solid var(--sand);
-    box-shadow:0 3px 8px rgba(18,49,43,0.15);
+    width:42px;height:42px;border-radius:50%;flex-shrink:0;
+    object-fit:cover;border:2px solid #fff;
+    box-shadow:0 2px 8px rgba(18,49,43,0.16);
   }
+  .avatar-initial{background:linear-gradient(180deg,#f7f7f5 0%,#ecebe7 100%) !important;border:2px solid #fff !important;box-shadow:0 2px 8px rgba(18,49,43,0.16) !important;}
+  .avatar-initial svg{display:block;width:42px;height:42px;border-radius:50%;}
   .reviewer strong{font-size:0.88rem;display:block;}
   .reviewer span{font-size:0.76rem;color:var(--ink-soft);}
   .verified-badge{
-    display:inline-flex;align-items:center;gap:4px;
-    background:rgba(62,114,184,0.1);color:var(--rust-dark);
-    font-size:0.66rem;font-weight:700;letter-spacing:0.02em;
-    padding:4px 9px;border-radius:20px;white-space:nowrap;
+    display:inline-flex;align-items:center;gap:5px;
+    background:linear-gradient(180deg,#eef5ff 0%,#e6f0ff 100%);color:#1d4f91;
+    font-size:0.67rem;font-weight:700;letter-spacing:0.01em;
+    padding:4px 10px 4px 7px;border-radius:999px;white-space:nowrap;
+    border:1px solid rgba(59,130,246,0.22);
+    box-shadow:0 1px 2px rgba(29,79,145,0.08), inset 0 1px 0 rgba(255,255,255,0.9);
   }
+  .verified-badge svg{filter:drop-shadow(0 1px 1px rgba(0,0,0,0.18));}
 
   /* ===== BLOG ===== */
   .blog{background:var(--white);}
@@ -1732,7 +1738,7 @@
     .route-lightbox-info{padding:28px 26px;}
   }
 
-  /* ===== VIDEO LIGHTBOX — full-screen, video only, no info panel ===== */
+  /* ===== VIDEO LIGHTBOX,  full-screen, video only, no info panel ===== */
   .video-lightbox-overlay{
     position:fixed;inset:0;
     background:rgba(0,0,0,0.92);
@@ -1925,7 +1931,7 @@
     .tour-price-box{position:static;}
   }
 
-  /* ===== BLOG PAGE — Latest Posts list + sidebar (Marmot Tours-style layout) ===== */
+  /* ===== BLOG PAGE,  Latest Posts list + sidebar (Marmot Tours-style layout) ===== */
   .blog-listing{
     padding:70px 0 90px;
     --blog-accent:#DD7A2E;   /* warm orange, matches the reference site */
@@ -2000,7 +2006,7 @@
     .post-thumb{width:100%;height:200px;}
   }
 
-  /* ===== BLOG — Load More button ===== */
+  /* ===== BLOG,  Load More button ===== */
   .blog-loadmore-row{
     text-align:center;padding-top:34px;margin-top:10px;
     border-top:1px solid var(--sand-deep);max-width:1200px;margin-left:auto;margin-right:auto;
@@ -2015,7 +2021,7 @@
   }
   .blog-loadmore-btn:hover{background:#DD7A2E;color:var(--white);}
 
-  /* ===== BLOG — "Why ride with us?" trust strip (light, Marmot-style) ===== */
+  /* ===== BLOG,  "Why ride with us?" trust strip (light, Marmot-style) ===== */
   .trust-strip{background:var(--white);padding:70px 0 80px;text-align:center;}
   .script-heading{
     font-family:'Caveat',cursive;font-weight:700;
@@ -2041,7 +2047,7 @@
     .trust-strip-grid{grid-template-columns:1fr;}
   }
 
-  /* ===== BIKE TOURS LISTING (Group Tours page — category sidebar + option cards) ===== */
+  /* ===== BIKE TOURS LISTING (Group Tours page,  category sidebar + option cards) ===== */
   .bt-listing{
     padding:24px 0 90px;
     --bt-accent:#DD7A2E;
@@ -2557,7 +2563,7 @@
   .rental-note p{color:var(--ink-soft);font-size:0.92rem;margin:0;}
   @media (max-width:860px){.rental-info-grid{grid-template-columns:1fr;}}
 
-  /* ===== SIMPLE PAGE HEADER (About Us style) — used on Rental pages ===== */
+  /* ===== SIMPLE PAGE HEADER (About Us style),  used on Rental pages ===== */
   .site-topbar{
     position:relative;
     text-align:center;padding:40px 20px 30px;
@@ -2685,7 +2691,7 @@ html.lang-km em,html.lang-th em{font-style:normal}
 .wa-float{bottom:10px;right:10px}
 @media (max-width:520px){.wa-float{bottom:8px;right:8px;width:52px;height:52px}}
 
-/* Tours: customer reviews + team card — no empty space, cleaner look */
+/* Tours: customer reviews + team card,  no empty space, cleaner look */
 .cr-reviews{padding:28px 0 6px}
 .cr-team-card{background:linear-gradient(135deg,#fff 0%,#faf6ec 100%);border:1px solid var(--sand-deep);border-radius:18px;box-shadow:0 10px 28px rgba(34,31,26,.07);padding:20px 24px;gap:22px;align-items:center}
 .cr-team-flag{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:0 4px 12px rgba(34,31,26,.12);font-size:1.25rem}
