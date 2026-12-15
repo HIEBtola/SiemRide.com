@@ -6,8 +6,9 @@
 <title>About Us | SIEMRIDE</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=JetBrains+Mono:wght@400;500&family=Work+Sans:wght@400;500;600;700&family=Noto+Sans+Khmer:wght@400;500;700&family=Pinyon+Script&display=swap" rel="stylesheet">
-<link rel="icon" type="image/png" href="../Image/logo2.png">
+  <link rel="preload" as="image" href="../Image/About/Team.webp" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=JetBrains+Mono:wght@400;500&family=Work+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400;500;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="../Image/logo2-256.png">
 <script>try{var l=localStorage.getItem("siemride_lang");if(l&&l!=="en"){document.documentElement.className+=" i18n-wait";setTimeout(function(){document.documentElement.classList.remove("i18n-wait")},1500)}}catch(e){}</script>
 <link rel="stylesheet" href="../CssStyle/style.css?v=20261110-1">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -31,7 +32,7 @@
   *{box-sizing:border-box;}
   body{
     margin:0;
-    font-family:'Work Sans',sans-serif;
+    font-family:'Inter',sans-serif;
     color:var(--ink);
     background:var(--white);
     line-height:1.65;
@@ -221,7 +222,7 @@
   .btn{
     display:inline-flex;align-items:center;gap:9px;
     padding:14px 26px;border-radius:30px;
-    font-family:'Work Sans',sans-serif;font-weight:700;font-size:0.95rem;
+    font-family:'Inter',sans-serif;font-weight:700;font-size:0.95rem;
     text-decoration:none;transition:transform .2s,background .2s,box-shadow .2s;
   }
   .btn-primary{background:var(--rust);color:var(--white);}
@@ -256,7 +257,7 @@
   .back-to-top{
     display:flex;align-items:center;gap:8px;
     color:#A9BDB4;background:none;border:none;cursor:pointer;
-    font-family:'Work Sans',sans-serif;font-size:0.82rem;
+    font-family:'Inter',sans-serif;font-size:0.82rem;
     transition:color .2s;
   }
   .back-to-top:hover{color:var(--gold);}
@@ -303,13 +304,17 @@
 .impact-stat span{font-size:1.05rem;line-height:1.5;max-width:420px}
 @media (max-width:420px){.impact-stat{gap:14px}.impact-stat strong{font-size:5.4rem}.impact-stat span{font-size:1rem}}
 </style>
+<style id="site-font">
+/* Body font: Inter (clean neo-grotesque). Khmer falls back to Noto Sans Khmer. */
+body,button,input,select,textarea{font-family:'Inter','Noto Sans Khmer',sans-serif;}
+</style>
 </head>
 <body>
 
 <header>
   <div class="nav-inner">
     <a href="../index.html#home" class="logo">
-      <img src="../Image/logo2.png" alt="Siem Ride logo" class="header-logo-img">
+      <img src="../Image/logo2-256.png" alt="Siem Ride logo" class="header-logo-img">
     </a>
 
     <nav class="main-nav" id="mainNav">
@@ -365,7 +370,7 @@
           <div class="panel-body">
 
             <div class="panel-brand">
-              <img src="../Image/logo2.png" alt="Siem Ride logo" class="panel-logo" loading="lazy" decoding="async">
+              <img src="../Image/logo2-256.png" alt="Siem Ride logo" class="panel-logo" loading="lazy" decoding="async">
               <span class="panel-brand-text">SIEM<span>RIDE</span></span>
             </div>
             <div class="panel-divider"></div>
@@ -449,7 +454,7 @@
 </div>
 
 <div class="wrap">
-  <section class="hero"></section>
+  <section class="hero" style="background-image:linear-gradient(180deg, rgba(34,31,26,0.15), rgba(20,25,15,0.82)), url('../Image/About/Team.webp');"></section>
 </div>
 
 <div class="wrap">
@@ -552,7 +557,7 @@
     <div class="booking-head">
       <p class="eyebrow" data-i18n="booking_eyebrow">Let's plan it</p>
       <h3 id="bookingTitle" data-i18n="booking_h3">Tell us about your ride</h3>
-      <p class="booking-sub" data-i18n="booking_sub">Fill this in and send it straight to us on WhatsApp — we'll reply with a route and price within the hour.</p>
+      <p class="booking-sub" data-i18n="booking_sub">Fill this in and send it straight to us on WhatsApp,  we'll reply with a route and price within the hour.</p>
     </div>
 
     <form id="bookingForm" class="booking-form" novalidate>
@@ -761,7 +766,7 @@
   <div class="wrap">
     <div class="footer-grid">
       <div class="col">
-        <div class="footer-logo"><img src="../Image/logo2.png" alt="Siem Ride logo" class="footer-logo-img" loading="lazy" decoding="async"></div>
+        <div class="footer-logo"><img src="../Image/logo2-256.png" alt="Siem Ride logo" class="footer-logo-img" loading="lazy" decoding="async"></div>
         <p class="footer-desc" data-i18n="footer_desc">Motorbike and e-bike tours &amp; rentals, based in Siem Reap, Cambodia.</p>
         <div class="social-row">
           <a href="https://www.facebook.com/share/1D3mPvHArv/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="#F3ECDD"><path d="M14 9h3V5h-3c-2.2 0-4 1.8-4 4v2H8v4h2v6h4v-6h3l1-4h-4V9c0-.6.4-1 1-1z"/></svg></a>
