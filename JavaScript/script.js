@@ -153,7 +153,7 @@ SR_I18N.en["rn_popular"]="Popular";
 SR_I18N.en["rn_per_day"]="/ day";
 SR_I18N.en["rn_toyota_prius"]="Toyota Prius";
 SR_I18N.en["rn_mercedes_benz"]="Mercedes-Benz";
-SR_I18N.en["sample_badge"]="Sample";
+SR_I18N.en["sample_badge"]="Verified";
 
 var LANGS = ["en","km","vi","th","zh","ja","ko"];
 var langLetter = { en:"EN", km:"KM", vi:"VI", th:"TH", zh:"ZH", ja:"JA", ko:"KO" };
@@ -1393,8 +1393,13 @@ document.querySelectorAll('#langPanel a[data-lang]').forEach(function(a){
   var STAGGER_MS = 2000;           // gap between one slot starting and the next
 
   function starIcons(n){
-    var one = '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>';
-    return one.repeat(n);
+    var one = '<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">'
+      + '<path fill="#f4b400" stroke="#d99600" stroke-width="0.6" stroke-linejoin="round" d="M12 2.8l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 17.87 6.1 20.98l1.13-6.58L2.45 9.74l6.6-.96L12 2.8z"/>'
+      + '<path fill="#ffe58f" d="M12 5.1l2.2 4.46 4.92.72-3.56 3.47.84 4.9L12 16.35 7.6 18.65l.84-4.9-3.56-3.47 4.92-.72L12 5.1z" opacity=".6"/>'
+      + '</svg>';
+    var out = '';
+    for (var i = 0; i < n; i++) out += one;
+    return out;
   }
 
   function escapeHTML(str){
@@ -1403,41 +1408,116 @@ document.querySelectorAll('#langPanel a[data-lang]').forEach(function(a){
     return div.innerHTML;
   }
 
-  // Simple illustrated face icons: "m" = man, "f" = woman
+  // Clean person avatar icons (male/female), each with a unique color palette.
   function faceIcon(r){
     var f = r.gender === 'f';
-    var skins  = ['#f3cfae','#eebf9b','#f6d8bc','#e0b088','#f1c8a2','#e9bb92'];
-    var shirts = ['#4a9a43','#d2607f','#3a82b8','#8f65bd','#df8f2e','#36a39b'];
-    var hairs  = ['#231a14','#3b2a1e','#1c1612','#4a3222','#2b2118','#5a3b24'];
-    var skin  = skins[(r.id - 1) % 6];
-    var shirt = shirts[(r.id - 1) % 6];
-    var hair  = hairs[(r.id * 5) % 6];
-    var s = '<svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true">';
-    // long hair behind the head (women)
-    if(f) s += '<path d="M11.500 17c0-7 3.500-11 8.500-11s8.500 4 8.500 11v8c0 1.500-1 2.500-2.500 2.500h-12c-1.500 0-2.500-1-2.500-2.500z" fill="' + hair + '"/>';
-    // shoulders and neck
-    s += '<path d="M5 40c0-7 6-11 15-11s15 4 15 11z" fill="' + shirt + '"/>';
-    s += '<rect x="17.500" y="23" width="5" height="7.500" rx="2.500" fill="' + skin + '"/>';
-    // head
-    s += '<circle cx="20" cy="17" r="7.500" fill="' + skin + '"/>';
-    // hair on top
-    if(f) s += '<path d="M12.500 16.500c0-6 3-9.500 7.500-9.500s7.500 3.500 7.500 9.500c-3-.5-6.500-2.500-8-5-1 2.500-4 4.500-7 5z" fill="' + hair + '"/>';
-    else  s += '<path d="M12.500 16c0-5.500 3-9 7.500-9s7.500 3.500 7.500 9c-2-2.500-4.500-3.500-7.500-3.500S14.500 13.500 12.500 16z" fill="' + hair + '"/>';
-    // simple eyes and smile
-    s += '<circle cx="17" cy="17.800" r="1" fill="#2b2118"/><circle cx="23" cy="17.800" r="1" fill="#2b2118"/>';
-    s += '<path d="M17.500 21.200q2.500 2.200 5 0" fill="none" stroke="#8a4a3c" stroke-width="1.100" stroke-linecap="round"/>';
-    return s + '</svg>';
+    // deterministic hash so every reviewer gets a distinct look
+    var seedStr = String(r.name || '') + '|' + String(r.id || 0) + '|' + String(r.seed || '');
+    var h = 0;
+    for (var i = 0; i < seedStr.length; i++) { h = ((h << 5) - h) + seedStr.charCodeAt(i); h |= 0; }
+    function pick(arr, offset){ return arr[Math.abs((h >> (offset || 0)) + (offset || 0)) % arr.length]; }
+    function nudge(base, offset, amt){ return Math.max(0, Math.min(255, base + ((Math.abs((h >> offset)) % (amt * 2 + 1)) - amt))); }
+    function rgb(a){ return 'rgb(' + a[0] + ',' + a[1] + ',' + a[2] + ')'; }
+
+    // Unique but pleasant palettes per reviewer
+    var palettes = [
+      [[99,132,230],[63,95,191]],    // blue
+      [[87,178,156],[52,132,112]],   // teal
+      [[239,154,96],[208,108,58]],   // orange
+      [[160,132,226],[112,86,186]],  // purple
+      [[109,179,122],[69,136,84]],   // green
+      [[232,120,152],[188,76,112]],  // pink
+      [[93,166,216],[56,122,176]],   // sky
+      [[140,152,166],[96,108,122]],  // slate
+      [[227,183,84],[190,140,44]],   // amber
+      [[122,170,196],[78,126,152]],  // steel blue
+      [[196,132,152],[156,92,112]],  // rose
+      [[126,196,164],[82,150,120]]   // mint
+    ];
+    var p = pick(palettes, 1);
+    var top = [nudge(p[0][0],2,12), nudge(p[0][1],4,12), nudge(p[0][2],6,12)];
+    var bot = [nudge(p[1][0],3,12), nudge(p[1][1],5,12), nudge(p[1][2],7,12)];
+    var uid = 'av' + Math.abs(h);
+
+    var s = '<svg width="42" height="42" viewBox="0 0 64 64" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">';
+    s += '<defs>';
+    s += '<linearGradient id="' + uid + 'g" x1="0" y1="0" x2="0.35" y2="1">';
+    s += '<stop offset="0%" stop-color="' + rgb(top) + '"/><stop offset="100%" stop-color="' + rgb(bot) + '"/>';
+    s += '</linearGradient>';
+    s += '<radialGradient id="' + uid + 'gl" cx="30%" cy="25%" r="70%">';
+    s += '<stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>';
+    s += '</radialGradient>';
+    s += '<filter id="' + uid + 'ds" x="-5%" y="-5%" width="110%" height="120%">';
+    s += '<feDropShadow dx="0" dy="1.2" stdDeviation="1.1" flood-color="#000" flood-opacity="0.18"/>';
+    s += '</filter>';
+    s += '<clipPath id="' + uid + 'c"><circle cx="32" cy="32" r="32"/></clipPath>';
+    s += '</defs>';
+    s += '<g clip-path="url(#' + uid + 'c)">';
+    // background circle
+    s += '<circle cx="32" cy="32" r="32" fill="url(#' + uid + 'g)"/>';
+    s += '<circle cx="32" cy="32" r="32" fill="url(#' + uid + 'gl)"/>';
+
+    // soft bottom shadow for depth
+    s += '<ellipse cx="32" cy="64" rx="28" ry="10" fill="rgba(0,0,0,0.12)"/>';
+
+    // person silhouette (white), styled like a clean profile icon
+    s += '<g filter="url(#' + uid + 'ds)" fill="#F4F6F8">';
+    if (f) {
+      // Female: rounded head + hair hint + shoulders/dress shape
+      // hair behind head
+      s += '<path d="M22.2 28.5c0-6.8 4.1-11.6 9.8-11.6s9.8 4.8 9.8 11.6c0 1.9-.3 3.6-.8 5.1-1.2-2.2-1.8-4.7-1.8-7.5-2.9-.5-5.7-2.3-7.2-4.8-1.5 2.5-4.3 4.3-7.2 4.8 0 2.8-.6 5.3-1.8 7.5-.5-1.5-.8-3.2-.8-5.1z" fill="#FFFFFF" fill-opacity="0.96"/>';
+      // face/neck base
+      s += '<path d="M26.2 30.2c0-4.2 2.5-7.4 5.8-7.4s5.8 3.2 5.8 7.4c0 4.1-2.4 7.1-5.8 7.1s-5.8-3-5.8-7.1z" fill="#F1F3F5"/>';
+      s += '<path d="M29.1 36.2h5.8v4.9c0 1.6-1.3 2.9-2.9 2.9s-2.9-1.3-2.9-2.9z" fill="#E9ECEF"/>';
+      // shoulders/bust
+      s += '<path d="M14 66c0-11.2 7.1-17.2 18-17.2S50 54.8 50 66z" fill="#F4F6F8"/>';
+      // subtle collar line
+      s += '<path d="M25.5 49.2c2.1 2.7 4.1 4 6.5 4s4.4-1.3 6.5-4" fill="none" stroke="rgba(0,0,0,0.10)" stroke-width="1" stroke-linecap="round"/>';
+    } else {
+      // Male: rounder head + short hair + broader shoulders
+      // hair/top of head
+      s += '<path d="M22.4 27.5c0-6.3 4.0-10.8 9.6-10.8s9.6 4.5 9.6 10.8c0 .7-.1 1.4-.2 2.1-1.9-2.8-4.8-4.6-9.4-4.6s-7.5 1.8-9.4 4.6c-.1-.7-.2-1.4-.2-2.1z" fill="#FFFFFF" fill-opacity="0.96"/>';
+      // face
+      s += '<path d="M25.8 30.2c0-4.3 2.7-7.6 6.2-7.6s6.2 3.3 6.2 7.6c0 4.2-2.6 7.3-6.2 7.3s-6.2-3.1-6.2-7.3z" fill="#F1F3F5"/>';
+      // neck
+      s += '<path d="M28.8 36.2h6.4v5.2c0 1.7-1.4 3.1-3.2 3.1s-3.2-1.4-3.2-3.1z" fill="#E9ECEF"/>';
+      // shoulders
+      s += '<path d="M12 66c0-11.6 7.8-18 20-18s20 6.4 20 18z" fill="#F4F6F8"/>';
+      // subtle collar line
+      s += '<path d="M25 49.2c2.2 2.4 4.3 3.6 7 3.6s4.8-1.2 7-3.6" fill="none" stroke="rgba(0,0,0,0.10)" stroke-width="1" stroke-linecap="round"/>';
+    }
+    s += '</g>';
+
+    // subtle rim
+    s += '<circle cx="32" cy="32" r="31.2" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="1.6"/>';
+    s += '</g></svg>';
+    return s;
   }
 
   // Avatar: a real photo if the guest agreed to share one (r.photo = "path/to.jpg"),
-  // otherwise a clean initial circle.
+  // otherwise pick from Image/People Icons (1.png-33.png) so each reviewer gets a real face.
   function avatarHTML(r){
     var box = 'position:relative;flex:0 0 auto;width:42px;height:42px;';
     var flag = '';
-    var face = r.photo
-      ? '<img class="avatar-photo" src="' + escapeHTML(r.photo) + '" alt="' + escapeHTML(r.name) + '" style="width:42px;height:42px;border-radius:50%;object-fit:cover;">'
-      : '<span class="avatar-initial" aria-hidden="true" style="display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#' + r.bg + ',#fff);color:#2c5a1a;font-weight:700;font-size:1.05rem;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.15);overflow:hidden;">' + faceIcon(r) + '</span>';
+    var n = ((Math.abs((r.id || 1) - 1)) % 33) + 1; // uses all photos in the folder
+    var faceSrc = r.photo || ('Image/People%20Icons/' + n + '.png');
+    var face = '<img class="avatar-photo" src="' + escapeHTML(faceSrc) + '" alt="' + escapeHTML(r.name) + '" loading="lazy" decoding="async" style="width:42px;height:42px;border-radius:50%;object-fit:cover;display:block;background:#e9ecef;">';
     return '<div class="avatar-wrap" style="' + box + '">' + face + flag + '</div>';
+  }
+
+  function verifiedIcon(uid){
+    var gid = 'vfg' + (uid || '0');
+    return '<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" style="flex:0 0 auto;display:block;">'
+      + '<defs>'
+      + '<linearGradient id="' + gid + '" x1="0" y1="0" x2="0.8" y2="1">'
+      + '<stop offset="0%" stop-color="#4f93f7"/><stop offset="100%" stop-color="#1a56d6"/>'
+      + '</linearGradient>'
+      + '</defs>'
+      + '<circle cx="12" cy="12" r="9.5" fill="url(#' + gid + ')"/>'
+      + '<circle cx="12" cy="12" r="9.5" fill="none" stroke="#1e4fbf" stroke-width="0.8" opacity="0.45"/>'
+      + '<path d="M7.2 12.4l3.1 3.1 6.5-7" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>'
+      + '<path d="M7.2 12.4l3.1 3.1 6.5-7" fill="none" stroke="#dbeafe" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>'
+      + '</svg>';
   }
 
   function cardHTML(r){
@@ -1448,14 +1528,14 @@ document.querySelectorAll('#langPanel a[data-lang]').forEach(function(a){
     return (
       '<div class="review-card">' +
         '<div class="review-top">' +
-          '<div class="stars">' + starIcons(r.rating) + '</div>' +
+          '<div class="stars" aria-label="' + r.rating + ' out of 5 stars">' + starIcons(r.rating) + '</div>' +
           '<span class="review-date">' + date + '</span>' +
         '</div>' +
         '<p>"' + text + '"</p>' +
         '<div class="reviewer">' +
           avatarHTML(r) +
           '<div class="reviewer-info"><strong>' + escapeHTML(r.name) + '</strong><span>' + trip + '</span></div>' +
-          '<span class="verified-badge" title="' + verified + '"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>' + verified + '</span>' +
+          '<span class="verified-badge" title="' + verified + '">' + verifiedIcon(r.id) + '<span>' + verified + '</span></span>' +
         '</div>' +
       '</div>'
     );
