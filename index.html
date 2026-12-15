@@ -7,11 +7,13 @@
 <title>HOME | SIEMRIDE</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preload" as="image" href="Image/Home/Home1.webp" fetchpriority="high">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=JetBrains+Mono:wght@400;500&family=Work+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400;500;700&family=Pinyon+Script&display=swap" rel="stylesheet">
 <script>try{var l=localStorage.getItem("siemride_lang");if(l&&l!=="en"){document.documentElement.className+=" i18n-wait";setTimeout(function(){document.documentElement.classList.remove("i18n-wait")},1500)}}catch(e){}</script>
 <link rel="stylesheet" href="CssStyle/style.css?v=20261110-1">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-<link rel="icon" type="image/png" href="Image/logo2.png">
+<link rel="icon" type="image/png" href="Image/logo2-256.png">
 <style>
   /* Main nav labels in caps; dropdown/sub-nav items keep normal case */
   .main-nav > ul > li > a,
@@ -114,7 +116,7 @@ body,button,input,select,textarea{font-family:'Inter','Noto Sans Khmer',sans-ser
 <header>
   <div class="nav-inner">
     <a href="#home" class="logo">
-      <img src="Image/logo2.png" alt="Siem Ride logo" class="header-logo-img">
+      <img src="Image/logo2-256.png" alt="Siem Ride logo" class="header-logo-img" width="220" height="68" decoding="async">
     </a>
 
     <nav class="main-nav" id="mainNav">
@@ -169,7 +171,7 @@ body,button,input,select,textarea{font-family:'Inter','Noto Sans Khmer',sans-ser
           <div class="panel-body">
 
             <div class="panel-brand">
-              <img src="Image/logo2.png" alt="Siem Ride logo" class="panel-logo" loading="lazy" decoding="async">
+              <img src="Image/logo2-256.png" alt="Siem Ride logo" class="panel-logo" loading="lazy" decoding="async" width="160" height="49">
               <span class="panel-brand-text">SIEM<span>RIDE</span></span>
             </div>
             <div class="panel-divider"></div>
@@ -600,7 +602,7 @@ body,button,input,select,textarea{font-family:'Inter','Noto Sans Khmer',sans-ser
 
       <div class="route-card" id="dest-angkor">
         <div class="route-thumb route-thumb-clickable">
-          <img src="Image/Home/Home%20(4).webp" alt="Temple Backroads Loop" loading="lazy">
+          <img src="Image/Home/Home%20(4).webp" alt="Temple Backroads Loop" loading="lazy" decoding="async">
         </div>
         <div class="route-body">
           <h3 data-i18n="route1_title">Temple Backroads Loop</h3>
@@ -611,7 +613,7 @@ body,button,input,select,textarea{font-family:'Inter','Noto Sans Khmer',sans-ser
 
       <div class="route-card" id="dest-tonlesap">
         <div class="route-thumb route-thumb-clickable">
-          <img src="Image/Home/Home%20(6).webp" alt="Tonlé Sap Floating Villages" loading="lazy">
+          <img src="Image/Home/Home%20(6).webp" alt="Tonlé Sap Floating Villages" loading="lazy" decoding="async">
         </div>
         <div class="route-body">
           <h3 data-i18n="route2_title">Tonlé Sap Floating Villages</h3>
@@ -622,7 +624,7 @@ body,button,input,select,textarea{font-family:'Inter','Noto Sans Khmer',sans-ser
 
       <div class="route-card" id="dest-countryside">
         <div class="route-thumb route-thumb-clickable">
-          <img src="Image/Home/Home%20(5).webp" alt="Countryside &amp; Banteay Srei" loading="lazy">
+          <img src="Image/Home/Home%20(5).webp" alt="Countryside &amp; Banteay Srei" loading="lazy" decoding="async">
         </div>
         <div class="route-body">
           <h3 data-i18n="route3_title">Countryside &amp; Banteay Srei</h3>
@@ -824,7 +826,7 @@ body,button,input,select,textarea{font-family:'Inter','Noto Sans Khmer',sans-ser
       </div>
     </div>
 
-    <!-- NOTE: sample pricing below — update was/now prices to your real rates -->
+    <!-- NOTE: sample pricing below,  update was/now prices to your real rates -->
     <div class="rides-layout">
       <aside class="rides-filter">
         <h4 data-i18n="filterBy_h4">Filter By</h4>
@@ -856,7 +858,7 @@ body,button,input,select,textarea{font-family:'Inter','Noto Sans Khmer',sans-ser
 
       <div class="package-card" id="bike-tours" data-type="bike" data-style="guided" data-duration="fullday" data-price="40" data-order="1" data-popularity="3" data-keywords="motorbike moto half day full day guided group private Angkor">
         <div class="package-thumb">
-          <img src="Image/Home/Home%20(3).webp" alt="Bike tour riders on a rural Cambodian road" loading="lazy">
+          <img src="Image/Home/Home%20(3).webp" alt="Bike tour riders on a rural Cambodian road" loading="lazy" decoding="async">
           <span class="package-badge" data-i18n="sort_popular">Most Popular</span>
         </div>
         <div class="package-body">
@@ -887,7 +889,7 @@ body,button,input,select,textarea{font-family:'Inter','Noto Sans Khmer',sans-ser
 
       <div class="package-card" id="ebike-tours" data-type="ebike" data-style="guided" data-duration="hours" data-price="40" data-order="2" data-popularity="2" data-keywords="electric temple temples village sunset easy beginner first time Angkor few hours">
         <div class="package-thumb">
-          <img src="Image/Home/Home%20(1).webp" alt="E-bike tour through temples and nature" loading="lazy">
+          <img src="Image/Home/Home%20(3).webp" alt="E-bike tour through temples and nature" loading="lazy" decoding="async">
           <span class="package-badge" data-i18n="badge_easyRide">Easy Ride</span>
         </div>
         <div class="package-body">
@@ -895,7 +897,7 @@ body,button,input,select,textarea{font-family:'Inter','Noto Sans Khmer',sans-ser
             <h3 data-i18n="nav_ebikeTours">E-Bike Tours</h3>
             <div class="package-meta">
               <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.1-7-11a7 7 0 0114 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> Cambodia</span>
-              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg> <span data-i18n="ix_3_4_hours">3–4 Hours</span></span>
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg> <span data-i18n="ix_3_4_hours">3, 4 Hours</span></span>
             </div>
             <p data-i18n="ix_effortless_riding_for_first_timers">Effortless riding for first-timers.</p>
             <p data-i18n="tags_hint" class="package-tags-hint">Tap what interests you</p>
@@ -918,7 +920,7 @@ body,button,input,select,textarea{font-family:'Inter','Noto Sans Khmer',sans-ser
 
       <div class="package-card" id="rental" data-type="rental" data-style="selfdrive" data-duration="perday" data-price="5" data-order="3" data-popularity="1" data-keywords="scooter self drive daily cheap budget per day no guide">
         <div class="package-thumb">
-          <img src="Image/Home/Home%20(8).webp" alt="Rental scooter parked on a countryside trail" loading="lazy">
+          <img src="Image/Home/Home%20(8).webp" alt="Rental scooter parked on a countryside trail" loading="lazy" decoding="async">
           <span class="package-badge" data-i18n="badge_bestValue">Best Value</span>
         </div>
         <div class="package-body">
@@ -947,7 +949,7 @@ body,button,input,select,textarea{font-family:'Inter','Noto Sans Khmer',sans-ser
         </div>
       </div>
 
-      <p data-i18n="ix_no_rides_match_those_filters" class="rides-empty-msg" id="ridesEmptyMsg">No rides match those filters — try clearing one and searching again.</p>
+      <p data-i18n="ix_no_rides_match_those_filters" class="rides-empty-msg" id="ridesEmptyMsg">No rides match those filters,  try clearing one and searching again.</p>
 
       </div>
     </div>
@@ -1006,7 +1008,7 @@ body,button,input,select,textarea{font-family:'Inter','Noto Sans Khmer',sans-ser
               <div class="stars">★★★★★</div>
               <span class="review-date">3 weeks ago</span>
             </div>
-            <p>"Our guide took us down a dirt trail no tuk-tuk could reach — just us, rice paddies, and water buffalo. Best afternoon of the whole trip."</p>
+            <p>"Our guide took us down a dirt trail no tuk-tuk could reach,  just us, rice paddies, and water buffalo. Best afternoon of the whole trip."</p>
             <div class="reviewer">
               <img class="avatar-photo" src="https://api.dicebear.com/9.x/avataaars/svg?seed=Tola-Heab&backgroundColor=ffd5b3" alt="Tola Heab">
               <div class="reviewer-info"><strong>Tola Heab</strong><span>Countryside Backroads, 3 days</span></div>
@@ -1038,7 +1040,7 @@ body,button,input,select,textarea{font-family:'Inter','Noto Sans Khmer',sans-ser
   <div class="wrap">
     <div class="footer-grid">
       <div class="col">
-        <div class="footer-logo"><img src="Image/logo2.png" alt="Siem Ride logo" class="footer-logo-img" loading="lazy" decoding="async"></div>
+        <div class="footer-logo"><img src="Image/logo2-256.png" alt="Siem Ride logo" class="footer-logo-img" loading="lazy" decoding="async"></div>
         <p data-i18n="ix_motorbike_e_bike_tours_and" class="footer-desc">Motorbike &amp; e-bike tours and rentals in Siem Reap.</p>
         <div class="social-row">
           <a href="https://www.facebook.com/share/1D3mPvHArv/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="#F3ECDD"><path d="M14 9h3V5h-3c-2.2 0-4 1.8-4 4v2H8v4h2v6h4v-6h3l1-4h-4V9c0-.6.4-1 1-1z"/></svg></a>
