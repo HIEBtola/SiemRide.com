@@ -1,4 +1,4 @@
-/* SiemRide Smart Assistant — answers from the website's own tour & rental data (assistant-data.js).
+/* SiemRide Smart Assistant,  answers from the website's own tour & rental data (assistant-data.js).
    Loaded on demand when a visitor taps "Contact us" in the side menu. */
 (function(){
   if(window.SR_ASSISTANT) return;
@@ -18,7 +18,7 @@
   if(!ROOT.endsWith('/')) ROOT += '/';
 
   var existingLogo = document.querySelector('.header-logo-img, .panel-logo, link[rel~="icon"]');
-  var logo = (existingLogo && (existingLogo.src || existingLogo.href)) || (ROOT + 'Image/logo2.png');
+  var logo = (existingLogo && (existingLogo.src || existingLogo.href)) || (ROOT + 'Image/logo2-256.png');
 
   /* ---------- UI text (7 languages; tour/rental names stay as on the site) ---------- */
   var L = {
@@ -28,14 +28,14 @@
     incl:'Included',excl:'Not included',hl:'Highlights',itin:'Itinerary',dur:'Duration',start:'Start time',price:'Price',loc:'Location',notice:'Good to know',
     t_intro:'We run {n} tours around Siem Reap. Which style do you like?',r_intro:'We rent bicycles, e-bikes, motorbikes, tuk tuks and cars & vans. Which one?',
     cat_moto:'Motorbike tours',cat_bike:'Bike tours',cat_ebike:'E-bike tours',r_bike:'Bicycles',r_ebike:'E-bikes',r_moto:'Motos',r_tuktuk:'Tuk Tuk',r_carvan:'Car / Van',
-    in_cat:'Here are our {c}:',r_in:'Here is what we have for {c}:',fallback:"I'm not sure I understood that. Try a tour name, a rental type, prices or booking — or talk to our team.",
+    in_cat:'Here are our {c}:',r_in:'Here is what we have for {c}:',fallback:"I'm not sure I understood that. Try a tour name, a rental type, prices or booking,  or talk to our team.",
     closest:'Maybe you mean one of these?',human:'Our team is happy to help. Choose how to reach us:',call:'Call',wa:'WhatsApp',mail:'Email',msg:'Send a message',addr:'Address',
     book_how:'Booking is easy: tell us the tour or vehicle, your date and number of people. Tap below and we will reply on WhatsApp.',book_btn:'Book on WhatsApp',
     thanks:"You're welcome! Anything else I can help with?",bye:'Thanks for chatting! We are here whenever you need us.',more:'Anything else?',
     which_t:'Which tour would you like to know about?',ask_which:'Do you mean a tour or a rental?',as_tour:'{c} (tour)',as_rent:'{c} (rental)',
     price_sum:'Tours start from ${a} per rider. Rentals start from ${b} per day. Choose to see the full list:',deposit:'Deposit',info:'Good to know',need:'Info needed to book',
     pp:'per rider',cap:'Capacity',inclv:'Keylock & helmet included',noitin:'Full day-by-day details are on the tour page.',view:'View on tour page',
-    nodur:'The exact hours are not listed for this tour — our team can confirm them for you.',lead:'Popular picks',cheap_t:'Our lowest-priced tour is:',sun_t:'Here are our sunrise options:',nomatch:'I could not find that on our website.'},
+    nodur:'The exact hours are not listed for this tour,  our team can confirm them for you.',lead:'Popular picks',cheap_t:'Our lowest-priced tour is:',sun_t:'Here are our sunrise options:',nomatch:'I could not find that on our website.'},
   km:{title:'SiemRide',status:'អនឡាញ · ឆ្លើយតបភ្លាមៗ',hello:'សួស្តី! 👋 សូមស្វាគមន៍មកកាន់ SiemRide។ សួរខ្ញុំអំពីដំណើរកម្សាន្ត ការជួល តម្លៃ ឬរបៀបកក់។',ph:'វាយសំណួររបស់អ្នក…',
     c_tours:'ដំណើរកម្សាន្ត និងតម្លៃ',c_rent:'ការជួល',c_incl:'រួមបញ្ចូលអ្វីខ្លះ?',c_human:'និយាយជាមួយបុគ្គលិក',c_contact:'ព័ត៌មានទំនាក់ទំនង',c_book:'របៀបកក់',
     details:'ព័ត៌មានលម្អិត',book:'កក់នេះ',alltours:'ដំណើរកម្សាន្តទាំងអស់',allrent:'ការជួលទាំងអស់',back:'ជម្រើសផ្សេងទៀត',from:'ចាប់ពី',perday:'/ ថ្ងៃ',popular:'ពេញនិយម',upto:'រហូតដល់',
@@ -49,7 +49,7 @@
     which_t:'តើអ្នកចង់ដឹងអំពីដំណើរកម្សាន្តមួយណា?',ask_which:'តើអ្នកចង់បានដំណើរកម្សាន្ត ឬការជួល?',as_tour:'{c} (ដំណើរកម្សាន្ត)',as_rent:'{c} (ការជួល)',
     price_sum:'ដំណើរកម្សាន្តចាប់ពី ${a} ក្នុងម្នាក់។ ការជួលចាប់ពី ${b} ក្នុងមួយថ្ងៃ។ ជ្រើសរើសដើម្បីមើលបញ្ជីពេញលេញ៖',deposit:'ប្រាក់កក់',info:'ត្រូវដឹង',need:'ព័ត៌មានដែលត្រូវការសម្រាប់កក់',
     pp:'ក្នុងម្នាក់',cap:'ចំណុះ',inclv:'រួមបញ្ចូលសោ និងមួកសុវត្ថិភាព',noitin:'ព័ត៌មានលម្អិតពេញលេញមាននៅទំព័រដំណើរកម្សាន្ត។',view:'មើលនៅទំព័រដំណើរកម្សាន្ត',
-    nodur:'ម៉ោងពិតប្រាកដមិនបានបង្ហាញសម្រាប់ដំណើរកម្សាន្តនេះទេ — ក្រុមការងារអាចបញ្ជាក់ជូនអ្នក។',lead:'ជម្រើសពេញនិយម',cheap_t:'ដំណើរកម្សាន្តតម្លៃទាបបំផុតរបស់យើងគឺ៖',sun_t:'នេះជាជម្រើសថ្ងៃរះរបស់យើង៖',nomatch:'ខ្ញុំរកមិនឃើញនៅលើគេហទំព័ររបស់យើងទេ។'},
+    nodur:'ម៉ោងពិតប្រាកដមិនបានបង្ហាញសម្រាប់ដំណើរកម្សាន្តនេះទេ,  ក្រុមការងារអាចបញ្ជាក់ជូនអ្នក។',lead:'ជម្រើសពេញនិយម',cheap_t:'ដំណើរកម្សាន្តតម្លៃទាបបំផុតរបស់យើងគឺ៖',sun_t:'នេះជាជម្រើសថ្ងៃរះរបស់យើង៖',nomatch:'ខ្ញុំរកមិនឃើញនៅលើគេហទំព័ររបស់យើងទេ។'},
   zh:{title:'SiemRide',status:'在线 · 即时回复',hello:'你好！👋 欢迎来到 SiemRide。可以问我旅游线路、租赁、价格或如何预订。',ph:'输入您的问题…',
     c_tours:'旅游与价格',c_rent:'租赁',c_incl:'包含什么？',c_human:'联系真人',c_contact:'联系方式',c_book:'如何预订',
     details:'详情',book:'预订',alltours:'全部旅游',allrent:'全部租赁',back:'更多选项',from:'起',perday:'/ 天',popular:'热门',upto:'最多',
@@ -98,14 +98,14 @@
     incl:'Bao gồm',excl:'Không bao gồm',hl:'Điểm nổi bật',itin:'Lịch trình',dur:'Thời gian',start:'Giờ bắt đầu',price:'Giá',loc:'Địa điểm',notice:'Lưu ý',
     t_intro:'Chúng tôi có {n} tour quanh Siem Reap. Bạn thích kiểu nào?',r_intro:'Chúng tôi cho thuê xe đạp, xe đạp điện, xe máy, tuk tuk và ô tô/xe van. Bạn cần loại nào?',
     cat_moto:'Tour xe máy',cat_bike:'Tour xe đạp',cat_ebike:'Tour xe đạp điện',r_bike:'Xe đạp',r_ebike:'Xe đạp điện',r_moto:'Xe máy',r_tuktuk:'Tuk Tuk',r_carvan:'Ô tô / Xe van',
-    in_cat:'Đây là {c} của chúng tôi:',r_in:'Đây là những gì chúng tôi có cho {c}:',fallback:'Tôi chưa hiểu rõ. Hãy hỏi về tên tour, loại xe thuê, giá hoặc cách đặt — hoặc liên hệ nhóm của chúng tôi.',
+    in_cat:'Đây là {c} của chúng tôi:',r_in:'Đây là những gì chúng tôi có cho {c}:',fallback:'Tôi chưa hiểu rõ. Hãy hỏi về tên tour, loại xe thuê, giá hoặc cách đặt,  hoặc liên hệ nhóm của chúng tôi.',
     closest:'Có phải bạn muốn hỏi một trong những mục này?',human:'Đội ngũ của chúng tôi sẵn sàng giúp. Chọn cách liên hệ:',call:'Gọi',wa:'WhatsApp',mail:'Email',msg:'Gửi tin nhắn',addr:'Địa chỉ',
     book_how:'Đặt rất dễ: cho chúng tôi biết tour hoặc xe, ngày và số người. Nhấn bên dưới, chúng tôi sẽ trả lời qua WhatsApp.',book_btn:'Đặt qua WhatsApp',
     thanks:'Không có gì! Bạn cần giúp gì nữa không?',bye:'Cảm ơn bạn đã trò chuyện! Chúng tôi luôn sẵn sàng.',more:'Bạn cần gì nữa không?',
     which_t:'Bạn muốn biết về tour nào?',ask_which:'Bạn hỏi về tour hay thuê xe?',as_tour:'{c} (tour)',as_rent:'{c} (thuê xe)',
     price_sum:'Tour từ ${a}/người. Thuê xe từ ${b}/ngày. Chọn để xem danh sách đầy đủ:',deposit:'Đặt cọc',info:'Lưu ý',need:'Thông tin cần để đặt',
     pp:'mỗi người',cap:'Sức chứa',inclv:'Gồm khóa và mũ bảo hiểm',noitin:'Lịch trình chi tiết có trên trang tour.',view:'Xem trên trang tour',
-    nodur:'Chưa có giờ chính xác cho tour này — đội ngũ của chúng tôi có thể xác nhận cho bạn.',lead:'Gợi ý phổ biến',cheap_t:'Tour giá thấp nhất của chúng tôi là:',sun_t:'Đây là các tour bình minh:',nomatch:'Tôi không tìm thấy mục này trên website.'},
+    nodur:'Chưa có giờ chính xác cho tour này,  đội ngũ của chúng tôi có thể xác nhận cho bạn.',lead:'Gợi ý phổ biến',cheap_t:'Tour giá thấp nhất của chúng tôi là:',sun_t:'Đây là các tour bình minh:',nomatch:'Tôi không tìm thấy mục này trên website.'},
   th:{title:'SiemRide',status:'ออนไลน์ · ตอบทันที',hello:'สวัสดี! 👋 ยินดีต้อนรับสู่ SiemRide ถามเรื่องทัวร์ เช่ารถ ราคา หรือวิธีจองได้เลย',ph:'พิมพ์คำถามของคุณ…',
     c_tours:'ทัวร์และราคา',c_rent:'เช่ารถ',c_incl:'รวมอะไรบ้าง?',c_human:'คุยกับเจ้าหน้าที่',c_contact:'ข้อมูลติดต่อ',c_book:'วิธีจอง',
     details:'รายละเอียด',book:'จองเลย',alltours:'ทัวร์ทั้งหมด',allrent:'เช่าทั้งหมด',back:'ตัวเลือกอื่น',from:'เริ่มที่',perday:'/ วัน',popular:'ยอดนิยม',upto:'สูงสุด',
@@ -280,7 +280,7 @@
     var t = KB.tours[i]; ctx.tour=i; ctx.tcat=t.cat;
     var h='';
     if(topic==='incl'){ h='<p><b>'+esc(t.title)+'</b></p><div class="sra-h5">'+T('incl')+'</div><ul class="sra-list">'+t.included.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>'+(t.excluded.length?'<div class="sra-h5">'+T('excl')+'</div><ul class="sra-list">'+t.excluded.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>':''); }
-    else if(topic==='itin'){ h='<p><b>'+esc(t.title)+'</b></p>'+(t.itinerary.length?'<ul class="sra-tl">'+t.itinerary.map(function(p){return '<li><b>'+esc(p[0])+'</b> — '+esc(p[1])+'</li>';}).join('')+'</ul>':'<p>'+T('noitin')+'</p>'); }
+    else if(topic==='itin'){ h='<p><b>'+esc(t.title)+'</b></p>'+(t.itinerary.length?'<ul class="sra-tl">'+t.itinerary.map(function(p){return '<li><b>'+esc(p[0])+'</b>,  '+esc(p[1])+'</li>';}).join('')+'</ul>':'<p>'+T('noitin')+'</p>'); }
     else if(topic==='price'){ h='<p><b>'+esc(t.title)+'</b></p><p><span class="sra-pr">'+T('from')+' '+money(t.price)+'</span> '+T('pp')+'</p>'+(t.priceNote?'<p style="font-size:13px;color:#6b6258">'+esc(t.priceNote)+'</p>':''); }
     else if(topic==='dur'){ var dm=t.title.match(/(\d+)-Day/i); h='<p><b>'+esc(t.title)+'</b></p><p>'+(t.duration?'⏱ '+esc(t.duration)+(t.start?' · '+T('start')+': '+esc(t.start):''):(dm?'⏱ '+esc(dm[0])+' · ':'')+T('nodur'))+'</p>'; }
     else {
