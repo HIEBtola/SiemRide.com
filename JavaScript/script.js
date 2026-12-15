@@ -1372,6 +1372,17 @@ document.querySelectorAll('#langPanel a[data-lang]').forEach(function(a){
     return div.innerHTML;
   }
 
+  // Avatar: a real photo if the guest agreed to share one (r.photo = "path/to.jpg"),
+  // otherwise a clean initial circle.
+  function avatarHTML(r){
+    var box = 'position:relative;flex:0 0 auto;width:42px;height:42px;';
+    var flag = '';
+    var face = r.photo
+      ? '<img class="avatar-photo" src="' + escapeHTML(r.photo) + '" alt="' + escapeHTML(r.name) + '" style="width:42px;height:42px;border-radius:50%;object-fit:cover;">'
+      : '<span class="avatar-initial" aria-hidden="true" style="display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#' + r.bg + ',#fff);color:#2c5a1a;font-weight:700;font-size:1.05rem;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.15);">' + escapeHTML(Array.from(r.name.trim())[0] || '') + '</span>';
+    return '<div class="avatar-wrap" style="' + box + '">' + face + flag + '</div>';
+  }
+
   function cardHTML(r){
     var text = escapeHTML(t('review' + r.id + '_text'));
     var trip = escapeHTML(t('review' + r.id + '_trip'));
@@ -1385,7 +1396,7 @@ document.querySelectorAll('#langPanel a[data-lang]').forEach(function(a){
         '</div>' +
         '<p>"' + text + '"</p>' +
         '<div class="reviewer">' +
-          '<img class="avatar-photo" src="https://api.dicebear.com/9.x/avataaars/svg?seed=' + r.seed + '&backgroundColor=' + r.bg + '" alt="' + escapeHTML(r.name) + '">' +
+          avatarHTML(r) +
           '<div class="reviewer-info"><strong>' + escapeHTML(r.name) + '</strong><span>' + trip + '</span></div>' +
           '<span class="verified-badge" title="' + verified + '"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>' + verified + '</span>' +
         '</div>' +
@@ -1394,8 +1405,11 @@ document.querySelectorAll('#langPanel a[data-lang]').forEach(function(a){
   }
 
   // One independent rolling carousel per slot/box.
+  var shownIdx = [];               // review index currently on screen in each slot
   function makeSlotController(slotEl, startIndex){
+    var slotNo = shownIdx.length;
     var idx = startIndex % REVIEWS.length;
+    shownIdx[slotNo] = idx;
     var intervalId = null;
 
     function paint(instant){
@@ -1423,7 +1437,15 @@ document.querySelectorAll('#langPanel a[data-lang]').forEach(function(a){
     }
 
     function advance(){
-      idx = (idx + 1) % REVIEWS.length;
+      // move to the next reviewer who is NOT already showing in another box,
+      // so the three visible cards always have three different names
+      var next = (idx + 1) % REVIEWS.length, guard = 0;
+      while(REVIEWS.length > 3 && guard++ < REVIEWS.length &&
+            shownIdx.some(function(v, k){ return k !== slotNo && v === next; })){
+        next = (next + 1) % REVIEWS.length;
+      }
+      idx = next;
+      shownIdx[slotNo] = idx;
       paint(false);
     }
 
